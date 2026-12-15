@@ -1,0 +1,6752 @@
+[
+  {
+    "committed_at": "2026-12-15 16:21:28.828000",
+    "snapshot_id": 2513144227715664863,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2513144227715664863-0-119ce5e2-db00-464f-85ce-7631594499af.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "1"
+      ],
+      [
+        "total-files-size",
+        "2104"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:21:41.532000",
+    "snapshot_id": 8593046300573654288,
+    "parent_id": 2513144227715664863,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8593046300573654288-0-2bd4ec85-99b9-4577-95d6-9aa6e9ce6c68.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "2"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "2"
+      ],
+      [
+        "total-files-size",
+        "4188"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:21:58.135000",
+    "snapshot_id": 6673794201899621413,
+    "parent_id": 8593046300573654288,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6673794201899621413-0-f9d5a169-b26b-49f5-8a4a-fd61182630b0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "3"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "3"
+      ],
+      [
+        "total-files-size",
+        "6292"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:22:29.646000",
+    "snapshot_id": 3245916175600620216,
+    "parent_id": 6673794201899621413,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3245916175600620216-0-66bab4aa-068c-40cb-b05c-03a769348bde.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "4"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "4"
+      ],
+      [
+        "total-files-size",
+        "8396"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:22:58.912000",
+    "snapshot_id": 416177195239171429,
+    "parent_id": 3245916175600620216,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-416177195239171429-0-776a21cc-f942-4cfd-8ae9-4c1b8d0946c0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "5"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "5"
+      ],
+      [
+        "total-files-size",
+        "10500"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:23:36.443000",
+    "snapshot_id": 6264335308389081268,
+    "parent_id": 416177195239171429,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6264335308389081268-0-7242d988-2406-45ef-a128-15aa3d10084d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "6"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "6"
+      ],
+      [
+        "total-files-size",
+        "12604"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:24:06.334000",
+    "snapshot_id": 2189370244392643133,
+    "parent_id": 6264335308389081268,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2189370244392643133-0-e9cdca0a-681d-4116-90d8-5602bdbb9d46.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "7"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "7"
+      ],
+      [
+        "total-files-size",
+        "14697"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:24:22.050000",
+    "snapshot_id": 6302552405167259237,
+    "parent_id": 2189370244392643133,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6302552405167259237-0-d158a041-d540-44c3-b48f-48946a002c6b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "8"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "8"
+      ],
+      [
+        "total-files-size",
+        "16801"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:24:49.932000",
+    "snapshot_id": 8419083633546383937,
+    "parent_id": 6302552405167259237,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8419083633546383937-0-8322613d-a10c-40d1-a89f-0d44523a8918.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "9"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "9"
+      ],
+      [
+        "total-files-size",
+        "18905"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:25:11.194000",
+    "snapshot_id": 6901295511025464336,
+    "parent_id": 8419083633546383937,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6901295511025464336-0-e4e39cde-1d4c-47bb-bdc3-409d0dfb1924.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "10"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "10"
+      ],
+      [
+        "total-files-size",
+        "21009"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:25:39.242000",
+    "snapshot_id": 2985594891776769589,
+    "parent_id": 6901295511025464336,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2985594891776769589-0-7af8c9eb-5f55-4ccd-b3c7-af9bcc02b7b7.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "11"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "11"
+      ],
+      [
+        "total-files-size",
+        "23113"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:25:57.600000",
+    "snapshot_id": 2261430137607647517,
+    "parent_id": 2985594891776769589,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2261430137607647517-0-8a973db2-fe05-4ff5-a8e0-6695e009a133.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "12"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "12"
+      ],
+      [
+        "total-files-size",
+        "25217"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:26:15.873000",
+    "snapshot_id": 6752253591327388528,
+    "parent_id": 2261430137607647517,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6752253591327388528-0-c7b085cf-0eea-457c-9cf3-9dd45289bac2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "13"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "13"
+      ],
+      [
+        "total-files-size",
+        "27321"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:26:42.524000",
+    "snapshot_id": 4462189267503843433,
+    "parent_id": 6752253591327388528,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4462189267503843433-0-2ff2e802-9fa4-4825-b6ce-9d6d9794c1a1.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "14"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "14"
+      ],
+      [
+        "total-files-size",
+        "29405"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:27:16.575000",
+    "snapshot_id": 4621584146278299080,
+    "parent_id": 4462189267503843433,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4621584146278299080-0-be150eb1-7dd2-44e0-abf2-846e7ea8e83d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2124"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "15"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "15"
+      ],
+      [
+        "total-files-size",
+        "31529"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:27:42.214000",
+    "snapshot_id": 8215557886958761500,
+    "parent_id": 4621584146278299080,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8215557886958761500-0-e4b7a04e-dff1-4870-ab75-9d86c8ab7713.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "16"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "16"
+      ],
+      [
+        "total-files-size",
+        "33633"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:28:16.316000",
+    "snapshot_id": 2565302079901823982,
+    "parent_id": 8215557886958761500,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2565302079901823982-0-cea02c2a-df17-4017-a496-c81b5f572f1a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "17"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "17"
+      ],
+      [
+        "total-files-size",
+        "35737"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:28:35.623000",
+    "snapshot_id": 2806247540867991969,
+    "parent_id": 2565302079901823982,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2806247540867991969-0-b032cae5-0d64-4fd8-8463-805d8cd359d0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "18"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "18"
+      ],
+      [
+        "total-files-size",
+        "37841"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:29:25.668000",
+    "snapshot_id": 6903241954112730189,
+    "parent_id": 2806247540867991969,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6903241954112730189-0-d31cc292-5c3f-463f-932c-86fd3c30be50.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "19"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "19"
+      ],
+      [
+        "total-files-size",
+        "39945"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:30:08.089000",
+    "snapshot_id": 706500834795194150,
+    "parent_id": 6903241954112730189,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-706500834795194150-0-bc495096-d428-4f88-bd31-d7fd8c3d56f3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "20"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "20"
+      ],
+      [
+        "total-files-size",
+        "42049"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:30:30.522000",
+    "snapshot_id": 9184405339515873517,
+    "parent_id": 706500834795194150,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-9184405339515873517-0-75d8e9c7-300f-412a-9fc1-d1e9a0928f38.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "21"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "21"
+      ],
+      [
+        "total-files-size",
+        "44153"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:31:17.444000",
+    "snapshot_id": 3642078764961062638,
+    "parent_id": 9184405339515873517,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3642078764961062638-0-ab902762-f028-421b-9eac-2a18e4aa771a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "22"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "22"
+      ],
+      [
+        "total-files-size",
+        "46246"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:31:57.753000",
+    "snapshot_id": 5264269606987467281,
+    "parent_id": 3642078764961062638,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5264269606987467281-0-c6ffbaeb-dd30-4720-8b3c-06b05bdc9afd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "23"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "23"
+      ],
+      [
+        "total-files-size",
+        "48350"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 16:32:34.702000",
+    "snapshot_id": 4109040714705358556,
+    "parent_id": 5264269606987467281,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4109040714705358556-0-307013ce-85b5-4512-a74c-68f6c881d1bc.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "24"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "24"
+      ],
+      [
+        "total-files-size",
+        "50434"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:06:29.622000",
+    "snapshot_id": 1156891301828837694,
+    "parent_id": 4109040714705358556,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1156891301828837694-0-d9f24346-e261-47a8-a998-fa7f85cad427.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "25"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "25"
+      ],
+      [
+        "total-files-size",
+        "52538"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:07:04.712000",
+    "snapshot_id": 177781397389459606,
+    "parent_id": 1156891301828837694,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-177781397389459606-0-6117b079-d12b-4706-8690-4d42374167b2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "26"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "26"
+      ],
+      [
+        "total-files-size",
+        "54642"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:08:30.969000",
+    "snapshot_id": 9163909607790730824,
+    "parent_id": 177781397389459606,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-9163909607790730824-0-7e7d41dd-817c-4d10-a34a-38d1e072cfff.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "27"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "27"
+      ],
+      [
+        "total-files-size",
+        "56746"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:10:26.456000",
+    "snapshot_id": 5666307778070997651,
+    "parent_id": 9163909607790730824,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5666307778070997651-0-3bd01105-08a5-488a-9779-7a814c36eecd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "28"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "28"
+      ],
+      [
+        "total-files-size",
+        "58850"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:13:13.493000",
+    "snapshot_id": 4735282706824079110,
+    "parent_id": 5666307778070997651,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4735282706824079110-0-32cea7f5-cc5b-487a-b0fb-61e405308724.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "29"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "29"
+      ],
+      [
+        "total-files-size",
+        "60954"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:13:44.100000",
+    "snapshot_id": 4555713585572638853,
+    "parent_id": 4735282706824079110,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4555713585572638853-0-62c04f42-b00f-4a1b-b88f-f08bdfe59a28.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "30"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "30"
+      ],
+      [
+        "total-files-size",
+        "63058"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:14:08.389000",
+    "snapshot_id": 6138717041337390841,
+    "parent_id": 4555713585572638853,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6138717041337390841-0-e47dda27-0c0e-4a97-805c-d872ff112051.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "31"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "31"
+      ],
+      [
+        "total-files-size",
+        "65162"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:14:31.106000",
+    "snapshot_id": 6210887193384529593,
+    "parent_id": 6138717041337390841,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6210887193384529593-0-f4c482f9-b496-4eab-a37a-63f6560a6a95.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "32"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "32"
+      ],
+      [
+        "total-files-size",
+        "67266"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:15:05.417000",
+    "snapshot_id": 3338567611925756558,
+    "parent_id": 6210887193384529593,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3338567611925756558-0-9ae45cf3-5897-4026-b6ed-4a91f71afba0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "33"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "33"
+      ],
+      [
+        "total-files-size",
+        "69370"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:16:23.531000",
+    "snapshot_id": 239253719684669953,
+    "parent_id": 3338567611925756558,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-239253719684669953-0-9b7aaad2-d473-4ad7-9918-2c087dd5ca21.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "34"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "34"
+      ],
+      [
+        "total-files-size",
+        "71474"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:17:35.319000",
+    "snapshot_id": 8218640430674933570,
+    "parent_id": 239253719684669953,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8218640430674933570-0-b4677493-037a-49b7-91f6-4ca03c228570.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "35"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "35"
+      ],
+      [
+        "total-files-size",
+        "73578"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:19:07.594000",
+    "snapshot_id": 7309912543192826940,
+    "parent_id": 8218640430674933570,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7309912543192826940-0-f7040302-8f09-4c1f-9acc-f9c36283b634.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2124"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "36"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "36"
+      ],
+      [
+        "total-files-size",
+        "75702"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:20:58.079000",
+    "snapshot_id": 8247501438196056081,
+    "parent_id": 7309912543192826940,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8247501438196056081-0-92e8fc22-3f32-4305-8318-56b8fd62e3e6.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "37"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "37"
+      ],
+      [
+        "total-files-size",
+        "77806"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:22:00.723000",
+    "snapshot_id": 7099360734624016456,
+    "parent_id": 8247501438196056081,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7099360734624016456-0-b870847a-7fa6-4b00-bc04-8a5ee8687e06.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "38"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "38"
+      ],
+      [
+        "total-files-size",
+        "79910"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:23:29.712000",
+    "snapshot_id": 197460549984192110,
+    "parent_id": 7099360734624016456,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-197460549984192110-0-46ca69b5-4d7c-4dad-93cb-e454adedc476.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "39"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "39"
+      ],
+      [
+        "total-files-size",
+        "81994"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:26:48.515000",
+    "snapshot_id": 2247398718390734834,
+    "parent_id": 197460549984192110,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2247398718390734834-0-a378dcb8-aad5-4850-93c4-3f81723d2147.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "40"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "40"
+      ],
+      [
+        "total-files-size",
+        "84098"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:28:31.381000",
+    "snapshot_id": 8837503491527510491,
+    "parent_id": 2247398718390734834,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8837503491527510491-0-f3b542d4-9de6-431a-ad14-f90e03e96394.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "41"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "41"
+      ],
+      [
+        "total-files-size",
+        "86202"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:30:04.213000",
+    "snapshot_id": 2368433004382282426,
+    "parent_id": 8837503491527510491,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2368433004382282426-0-5ce2f80d-58ed-4fb0-a91d-5fab874e596f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "42"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "42"
+      ],
+      [
+        "total-files-size",
+        "88306"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:31:16.767000",
+    "snapshot_id": 3306918281156399024,
+    "parent_id": 2368433004382282426,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3306918281156399024-0-c5dbfaf0-0dcc-4ea0-abcb-c73dee106f2f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "43"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "43"
+      ],
+      [
+        "total-files-size",
+        "90410"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:32:44.935000",
+    "snapshot_id": 290536429701216865,
+    "parent_id": 3306918281156399024,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-290536429701216865-0-e4bbf4f7-8f72-434a-a833-456fb2302289.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "44"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "44"
+      ],
+      [
+        "total-files-size",
+        "92514"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:12.908000",
+    "snapshot_id": 3366114631489651888,
+    "parent_id": 290536429701216865,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3366114631489651888-0-59833e47-f8d9-4cc1-b9ee-002e62a598c6.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "45"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "45"
+      ],
+      [
+        "total-files-size",
+        "94618"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:20.196000",
+    "snapshot_id": 7125092620724917269,
+    "parent_id": 3366114631489651888,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7125092620724917269-0-0a05e79d-e223-48e3-9372-8a1ee92ac2a7.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "46"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "46"
+      ],
+      [
+        "total-files-size",
+        "96711"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:22.108000",
+    "snapshot_id": 5775492721264173526,
+    "parent_id": 7125092620724917269,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5775492721264173526-0-2ca474a9-b84e-4131-8c2a-7a68dc19c179.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "47"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "47"
+      ],
+      [
+        "total-files-size",
+        "98815"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:26.291000",
+    "snapshot_id": 7242813875613099274,
+    "parent_id": 5775492721264173526,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7242813875613099274-0-ed821a4c-84ab-4bf6-b50d-bf26107498c8.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "48"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "48"
+      ],
+      [
+        "total-files-size",
+        "100899"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:32.523000",
+    "snapshot_id": 306991166376775140,
+    "parent_id": 7242813875613099274,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-306991166376775140-0-873450da-5181-4fa0-8a0e-5b63e9af6ddf.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2124"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "49"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "49"
+      ],
+      [
+        "total-files-size",
+        "103023"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:36.884000",
+    "snapshot_id": 1831290039834327998,
+    "parent_id": 306991166376775140,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1831290039834327998-0-3f1b8076-9cc1-409a-965f-8a2762311634.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "50"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "50"
+      ],
+      [
+        "total-files-size",
+        "105127"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:38.436000",
+    "snapshot_id": 17210025162576532,
+    "parent_id": 1831290039834327998,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-17210025162576532-0-e3e47386-edcd-471b-8b1c-d0deb0f8b482.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "51"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "51"
+      ],
+      [
+        "total-files-size",
+        "107220"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:44.108000",
+    "snapshot_id": 1167857900152162859,
+    "parent_id": 17210025162576532,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1167857900152162859-0-de8cc5ac-7905-440a-8eff-fe43ddc068da.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "52"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "52"
+      ],
+      [
+        "total-files-size",
+        "109324"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:45.257000",
+    "snapshot_id": 3713277042298522956,
+    "parent_id": 1167857900152162859,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3713277042298522956-0-8c21537b-3460-4161-ba83-d692e702f6db.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "53"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "53"
+      ],
+      [
+        "total-files-size",
+        "111428"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:46.425000",
+    "snapshot_id": 6931731836591407387,
+    "parent_id": 3713277042298522956,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6931731836591407387-0-19bf5fa4-42c6-48e0-b2ae-ff012df53fbd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "54"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "54"
+      ],
+      [
+        "total-files-size",
+        "113521"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:47.791000",
+    "snapshot_id": 4896035440934947441,
+    "parent_id": 6931731836591407387,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4896035440934947441-0-5980c17d-7f84-4536-83bd-1147310b03b5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "55"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "55"
+      ],
+      [
+        "total-files-size",
+        "115605"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:48.908000",
+    "snapshot_id": 7212633493305809725,
+    "parent_id": 4896035440934947441,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7212633493305809725-0-e968002b-9abc-478d-907c-cdd23ff35c0b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "56"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "56"
+      ],
+      [
+        "total-files-size",
+        "117709"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:50.050000",
+    "snapshot_id": 1627532879576443055,
+    "parent_id": 7212633493305809725,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1627532879576443055-0-77e8bc90-1f5d-4f03-8126-5b4cc2f42833.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "57"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "57"
+      ],
+      [
+        "total-files-size",
+        "119813"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:51.326000",
+    "snapshot_id": 8375178934620269819,
+    "parent_id": 1627532879576443055,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8375178934620269819-0-d12e703d-ff2d-41ba-b10b-125d506de263.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "58"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "58"
+      ],
+      [
+        "total-files-size",
+        "121917"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:53.406000",
+    "snapshot_id": 6719059378983455798,
+    "parent_id": 8375178934620269819,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6719059378983455798-0-00dd7d3a-2410-4359-8797-aba163480b53.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "59"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "59"
+      ],
+      [
+        "total-files-size",
+        "124021"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:55.216000",
+    "snapshot_id": 1900488333622588214,
+    "parent_id": 6719059378983455798,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1900488333622588214-0-7ad699e3-c89b-411b-88a8-7aebeb5d1f37.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "60"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "60"
+      ],
+      [
+        "total-files-size",
+        "126125"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:34:57.653000",
+    "snapshot_id": 1305019065902347368,
+    "parent_id": 1900488333622588214,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1305019065902347368-0-6df271f5-e005-4e25-8c0d-818083cf890d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "61"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "61"
+      ],
+      [
+        "total-files-size",
+        "128218"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:00.122000",
+    "snapshot_id": 4846577812634151171,
+    "parent_id": 1305019065902347368,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4846577812634151171-0-84b2a149-1e27-4455-8a4f-f2d7bf9fd551.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "62"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "62"
+      ],
+      [
+        "total-files-size",
+        "130322"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:01.333000",
+    "snapshot_id": 2337336862447548764,
+    "parent_id": 4846577812634151171,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2337336862447548764-0-0c3c07c5-0e3d-4deb-94ba-49e74a5a7b36.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "63"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "63"
+      ],
+      [
+        "total-files-size",
+        "132406"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:04.051000",
+    "snapshot_id": 4044815492306721731,
+    "parent_id": 2337336862447548764,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4044815492306721731-0-ff77d8e7-a024-4037-bcdb-1aaa2c15ae8a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "64"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "64"
+      ],
+      [
+        "total-files-size",
+        "134490"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:09.169000",
+    "snapshot_id": 7249166140250121788,
+    "parent_id": 4044815492306721731,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7249166140250121788-0-f95f8eaf-c85b-485e-abda-f4d716a2cbb9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "65"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "65"
+      ],
+      [
+        "total-files-size",
+        "136594"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:10.854000",
+    "snapshot_id": 2050839516429997641,
+    "parent_id": 7249166140250121788,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2050839516429997641-0-beba398a-16ad-4631-9b92-38820fb7a3ab.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "66"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "66"
+      ],
+      [
+        "total-files-size",
+        "138698"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:12.930000",
+    "snapshot_id": 3401168223198747276,
+    "parent_id": 2050839516429997641,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3401168223198747276-0-40c799b2-fb23-455f-8617-35f694399f0c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "67"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "67"
+      ],
+      [
+        "total-files-size",
+        "140802"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:15.808000",
+    "snapshot_id": 4625794734275072621,
+    "parent_id": 3401168223198747276,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4625794734275072621-0-3c4aabd3-d4e3-4622-ad8e-dd1c7f694c82.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "68"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "68"
+      ],
+      [
+        "total-files-size",
+        "142886"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:17.656000",
+    "snapshot_id": 3378034260296625477,
+    "parent_id": 4625794734275072621,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3378034260296625477-0-898c8134-ce52-4d9b-aa13-02f813b32d7b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "69"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "69"
+      ],
+      [
+        "total-files-size",
+        "144990"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:19.564000",
+    "snapshot_id": 7387161520389964638,
+    "parent_id": 3378034260296625477,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7387161520389964638-0-be90eae8-2ed5-4235-a230-fd396e4a2610.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "70"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "70"
+      ],
+      [
+        "total-files-size",
+        "147094"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:21.241000",
+    "snapshot_id": 5427169177689981217,
+    "parent_id": 7387161520389964638,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5427169177689981217-0-c5bb54cd-f5c6-4149-9f63-2ee888433c98.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "71"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "71"
+      ],
+      [
+        "total-files-size",
+        "149198"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:24.160000",
+    "snapshot_id": 7858349385576748530,
+    "parent_id": 5427169177689981217,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7858349385576748530-0-c5e0e867-4061-480d-bdd2-1b514331f3c4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "72"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "72"
+      ],
+      [
+        "total-files-size",
+        "151302"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:25.841000",
+    "snapshot_id": 4660990248696270604,
+    "parent_id": 7858349385576748530,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4660990248696270604-0-8af9c508-6491-4eb6-a7cc-7a1dc1d03577.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "73"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "73"
+      ],
+      [
+        "total-files-size",
+        "153406"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:27.026000",
+    "snapshot_id": 6209866377734863459,
+    "parent_id": 4660990248696270604,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6209866377734863459-0-7dd560b8-bb28-4612-b199-5f263d32fff5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "74"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "74"
+      ],
+      [
+        "total-files-size",
+        "155510"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:35:30.204000",
+    "snapshot_id": 208965874039729369,
+    "parent_id": 6209866377734863459,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-208965874039729369-0-3f47a8c0-9d45-485d-a7b0-4d05a5c849b6.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "75"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "75"
+      ],
+      [
+        "total-files-size",
+        "157614"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:43.111000",
+    "snapshot_id": 6172026678985073939,
+    "parent_id": 208965874039729369,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6172026678985073939-0-d3f230c2-45c3-4ba1-b9dc-6e8b871ec968.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "76"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "76"
+      ],
+      [
+        "total-files-size",
+        "159718"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:44.176000",
+    "snapshot_id": 8470935517642907890,
+    "parent_id": 6172026678985073939,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8470935517642907890-0-3153cb20-fc5d-456c-b1e2-a76c2c6052c3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "77"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "77"
+      ],
+      [
+        "total-files-size",
+        "161822"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:45.159000",
+    "snapshot_id": 6641751197644741562,
+    "parent_id": 8470935517642907890,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6641751197644741562-0-24575d3a-9092-40f6-8899-2d43aa771311.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "78"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "78"
+      ],
+      [
+        "total-files-size",
+        "163926"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:46.255000",
+    "snapshot_id": 3206956783296740575,
+    "parent_id": 6641751197644741562,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3206956783296740575-0-b3bdfe2f-e9fb-4be9-a807-6a326dc82a02.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "79"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "79"
+      ],
+      [
+        "total-files-size",
+        "166030"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:47.555000",
+    "snapshot_id": 734865645521365457,
+    "parent_id": 3206956783296740575,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-734865645521365457-0-c77b979f-61eb-4e48-a78d-5ccb92a58b97.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "80"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "80"
+      ],
+      [
+        "total-files-size",
+        "168134"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:51.463000",
+    "snapshot_id": 594824235737062793,
+    "parent_id": 734865645521365457,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-594824235737062793-0-63a6502e-6787-4045-abab-e213f14ce3a1.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "81"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "81"
+      ],
+      [
+        "total-files-size",
+        "170218"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:53.061000",
+    "snapshot_id": 4270635236934731046,
+    "parent_id": 594824235737062793,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4270635236934731046-0-6f2cedd8-f483-4d4f-956f-8e8e74f348a9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "82"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "82"
+      ],
+      [
+        "total-files-size",
+        "172322"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:55.609000",
+    "snapshot_id": 7817915603192792665,
+    "parent_id": 4270635236934731046,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7817915603192792665-0-23f46ada-6c48-4aaa-9245-34d0898c131d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "83"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "83"
+      ],
+      [
+        "total-files-size",
+        "174426"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:57.213000",
+    "snapshot_id": 7383905833749110907,
+    "parent_id": 7817915603192792665,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7383905833749110907-0-77047a78-ca0c-4769-bb2f-d7a67bde334d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "84"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "84"
+      ],
+      [
+        "total-files-size",
+        "176530"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:48:58.416000",
+    "snapshot_id": 4369790461396537282,
+    "parent_id": 7383905833749110907,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4369790461396537282-0-819f9b30-a1b5-4de7-8c12-def58c6aa8d0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "85"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "85"
+      ],
+      [
+        "total-files-size",
+        "178634"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:02.020000",
+    "snapshot_id": 7906342201331680996,
+    "parent_id": 4369790461396537282,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7906342201331680996-0-dbdd3f15-f189-40a1-a39a-4b1af5bebe22.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "86"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "86"
+      ],
+      [
+        "total-files-size",
+        "180738"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:07.192000",
+    "snapshot_id": 6564921428811271760,
+    "parent_id": 7906342201331680996,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6564921428811271760-0-52df6e56-8540-4864-9fe8-2a22d1c7229b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "87"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "87"
+      ],
+      [
+        "total-files-size",
+        "182822"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:08.386000",
+    "snapshot_id": 5427281516687330178,
+    "parent_id": 6564921428811271760,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5427281516687330178-0-0bb8d2b7-96cc-48ad-9136-f07c76782a6f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "88"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "88"
+      ],
+      [
+        "total-files-size",
+        "184926"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:09.512000",
+    "snapshot_id": 448900304768123879,
+    "parent_id": 5427281516687330178,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-448900304768123879-0-56a9e02d-cb33-4f8c-9e80-d160288ac2c3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "89"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "89"
+      ],
+      [
+        "total-files-size",
+        "187030"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:10.572000",
+    "snapshot_id": 7650044987544712451,
+    "parent_id": 448900304768123879,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7650044987544712451-0-83044ef8-0149-4b1c-a049-68fc1fb8ddb2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "90"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "90"
+      ],
+      [
+        "total-files-size",
+        "189134"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:11.491000",
+    "snapshot_id": 2003570230883464806,
+    "parent_id": 7650044987544712451,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2003570230883464806-0-011ab2a1-d790-4350-801a-2c1bdaa2828a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "91"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "91"
+      ],
+      [
+        "total-files-size",
+        "191218"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:13.300000",
+    "snapshot_id": 2664161085380303598,
+    "parent_id": 2003570230883464806,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2664161085380303598-0-4bf85c38-4189-49bb-bb5a-2e5f5a274ac8.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2124"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "92"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "92"
+      ],
+      [
+        "total-files-size",
+        "193342"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:14.789000",
+    "snapshot_id": 3594415225586476129,
+    "parent_id": 2664161085380303598,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3594415225586476129-0-b17c445c-b1bb-4bf0-9806-34d80b102ae4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "93"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "93"
+      ],
+      [
+        "total-files-size",
+        "195446"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:15.913000",
+    "snapshot_id": 6215023655843569625,
+    "parent_id": 3594415225586476129,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6215023655843569625-0-673928bc-7545-47dd-b0f7-383b892b635f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "94"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "94"
+      ],
+      [
+        "total-files-size",
+        "197550"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:17.767000",
+    "snapshot_id": 706845929303087363,
+    "parent_id": 6215023655843569625,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-706845929303087363-0-38a406db-a7e4-4e5c-b70a-269c0e79664b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "95"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "95"
+      ],
+      [
+        "total-files-size",
+        "199654"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:19.997000",
+    "snapshot_id": 4860649350071016108,
+    "parent_id": 706845929303087363,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4860649350071016108-0-aa0ab0e5-6369-4dc7-8f46-aea020bbaa2b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "96"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "96"
+      ],
+      [
+        "total-files-size",
+        "201758"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:23.274000",
+    "snapshot_id": 5972383474248515858,
+    "parent_id": 4860649350071016108,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5972383474248515858-0-4a9de509-5d66-4314-91d7-c1e425b77bbe.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "97"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "97"
+      ],
+      [
+        "total-files-size",
+        "203862"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:27.510000",
+    "snapshot_id": 5857839745561764196,
+    "parent_id": 5972383474248515858,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5857839745561764196-0-aeedc5c0-25e2-444b-91e7-910c7b0ddf5b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "98"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "98"
+      ],
+      [
+        "total-files-size",
+        "205966"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:32.322000",
+    "snapshot_id": 4298009517801178227,
+    "parent_id": 5857839745561764196,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4298009517801178227-0-8808718d-2222-415d-89cf-87afe2ac2ea4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "99"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "99"
+      ],
+      [
+        "total-files-size",
+        "208070"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:33.709000",
+    "snapshot_id": 3259834140847653863,
+    "parent_id": 4298009517801178227,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3259834140847653863-0-f3d4b73b-63e7-4d95-bbd4-bdb30a3f8725.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "100"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "100"
+      ],
+      [
+        "total-files-size",
+        "210174"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:34.939000",
+    "snapshot_id": 6384078371928867900,
+    "parent_id": 3259834140847653863,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6384078371928867900-0-348c415d-e1b5-47f7-b7b4-a10a109c45a7.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "101"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "101"
+      ],
+      [
+        "total-files-size",
+        "212258"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:38.197000",
+    "snapshot_id": 6561747147724865706,
+    "parent_id": 6384078371928867900,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6561747147724865706-0-dde68a0d-f8bc-432e-aee5-2ffddcd96e3e.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "102"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "102"
+      ],
+      [
+        "total-files-size",
+        "214342"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:40.160000",
+    "snapshot_id": 141774150231116860,
+    "parent_id": 6561747147724865706,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-141774150231116860-0-7bf9543f-7e59-4ab0-8a49-222de6edfd4f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "103"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "103"
+      ],
+      [
+        "total-files-size",
+        "216446"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:42.380000",
+    "snapshot_id": 5212112102332052944,
+    "parent_id": 141774150231116860,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5212112102332052944-0-e9e5954e-dcd9-43d5-8c69-8ae07cf61a92.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "104"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "104"
+      ],
+      [
+        "total-files-size",
+        "218530"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:44.792000",
+    "snapshot_id": 5903954490379638454,
+    "parent_id": 5212112102332052944,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5903954490379638454-0-cd71a654-2b12-4cc7-9954-dcbdad4f7c99.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "105"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "105"
+      ],
+      [
+        "total-files-size",
+        "220634"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:45.967000",
+    "snapshot_id": 3509145299288744912,
+    "parent_id": 5903954490379638454,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3509145299288744912-0-056aa304-08aa-4171-9adc-fb12015bf828.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "106"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "106"
+      ],
+      [
+        "total-files-size",
+        "222718"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:48.519000",
+    "snapshot_id": 2421913849936164644,
+    "parent_id": 3509145299288744912,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2421913849936164644-0-19bd0e9b-dcc4-4c81-8325-554d06c774cb.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "107"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "107"
+      ],
+      [
+        "total-files-size",
+        "224811"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:50.827000",
+    "snapshot_id": 3643862978157442833,
+    "parent_id": 2421913849936164644,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3643862978157442833-0-a0ce9078-7b5b-4dec-8ea6-12b221cd6779.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "108"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "108"
+      ],
+      [
+        "total-files-size",
+        "226915"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:52.433000",
+    "snapshot_id": 5148658890238319933,
+    "parent_id": 3643862978157442833,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5148658890238319933-0-c0d42c5d-85fe-495d-99c2-95a7b1398beb.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "109"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "109"
+      ],
+      [
+        "total-files-size",
+        "229019"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:57.363000",
+    "snapshot_id": 6145500173783577318,
+    "parent_id": 5148658890238319933,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6145500173783577318-0-38568699-98ed-4ae2-acc7-dad7aded1d2d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "110"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "110"
+      ],
+      [
+        "total-files-size",
+        "231123"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:49:58.486000",
+    "snapshot_id": 5864617302495623342,
+    "parent_id": 6145500173783577318,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5864617302495623342-0-6288e1f7-f6cf-4162-b61e-1dbf7ff16dac.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "111"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "111"
+      ],
+      [
+        "total-files-size",
+        "233227"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:00.154000",
+    "snapshot_id": 1628513925081252346,
+    "parent_id": 5864617302495623342,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1628513925081252346-0-6ed50215-84d5-4e73-8b71-2ec52b8c7dcd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "112"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "112"
+      ],
+      [
+        "total-files-size",
+        "235331"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:03.673000",
+    "snapshot_id": 3323085221749115392,
+    "parent_id": 1628513925081252346,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3323085221749115392-0-e2e328e6-40d6-4416-a1a5-aa97c8c9e351.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "113"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "113"
+      ],
+      [
+        "total-files-size",
+        "237435"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:11.402000",
+    "snapshot_id": 5718817552449909894,
+    "parent_id": 3323085221749115392,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5718817552449909894-0-e2963f87-c41e-4889-8517-80d5b74f2cf5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "114"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "114"
+      ],
+      [
+        "total-files-size",
+        "239539"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:13.014000",
+    "snapshot_id": 7154940008917340125,
+    "parent_id": 5718817552449909894,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7154940008917340125-0-d2c89753-f8c8-40ce-b9b9-7e47cc16a4a2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "115"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "115"
+      ],
+      [
+        "total-files-size",
+        "241643"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:15.312000",
+    "snapshot_id": 3074207816974804179,
+    "parent_id": 7154940008917340125,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3074207816974804179-0-96705292-6ebe-4712-b4be-e75104894517.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "116"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "116"
+      ],
+      [
+        "total-files-size",
+        "243747"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:18.206000",
+    "snapshot_id": 8441636681559460038,
+    "parent_id": 3074207816974804179,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8441636681559460038-0-d8b30265-082f-4228-a519-cf7cca69e6e3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "117"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "117"
+      ],
+      [
+        "total-files-size",
+        "245840"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:23.296000",
+    "snapshot_id": 4273034496694715084,
+    "parent_id": 8441636681559460038,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4273034496694715084-0-56542064-6844-443e-aebd-e4800780a785.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "118"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "118"
+      ],
+      [
+        "total-files-size",
+        "247933"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:24.477000",
+    "snapshot_id": 5615953413944234766,
+    "parent_id": 4273034496694715084,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5615953413944234766-0-e26c3889-fd10-4738-908d-f201ac198cf5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "119"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "119"
+      ],
+      [
+        "total-files-size",
+        "250026"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:25.540000",
+    "snapshot_id": 6688814480689828938,
+    "parent_id": 5615953413944234766,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6688814480689828938-0-5d6692a8-a68e-454e-b946-82ae67114efe.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "120"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "120"
+      ],
+      [
+        "total-files-size",
+        "252119"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:28.403000",
+    "snapshot_id": 4978532759317910429,
+    "parent_id": 6688814480689828938,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4978532759317910429-0-138f4e7f-bdfa-4375-ab67-bd5897d1eef6.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "121"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "121"
+      ],
+      [
+        "total-files-size",
+        "254223"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:32.456000",
+    "snapshot_id": 3453769630213626953,
+    "parent_id": 4978532759317910429,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3453769630213626953-0-f25d8040-cbd2-48f8-a70f-27e14e8a1ba9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "122"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "122"
+      ],
+      [
+        "total-files-size",
+        "256327"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:37.225000",
+    "snapshot_id": 2653184815387632296,
+    "parent_id": 3453769630213626953,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2653184815387632296-0-b375e65f-6292-49f1-82e0-886109409775.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "123"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "123"
+      ],
+      [
+        "total-files-size",
+        "258431"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:40.695000",
+    "snapshot_id": 8142602005415886737,
+    "parent_id": 2653184815387632296,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8142602005415886737-0-cf0198d1-663e-4141-8833-bfa2c5cf7918.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "124"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "124"
+      ],
+      [
+        "total-files-size",
+        "260535"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:43.761000",
+    "snapshot_id": 1583306269682556805,
+    "parent_id": 8142602005415886737,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1583306269682556805-0-3df077f9-583f-4840-81dd-16a9c97aca8c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "125"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "125"
+      ],
+      [
+        "total-files-size",
+        "262639"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:49.036000",
+    "snapshot_id": 9221685414632533110,
+    "parent_id": 1583306269682556805,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-9221685414632533110-0-b15bc2c8-4988-49e5-ae2c-bb7feecfd090.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "126"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "126"
+      ],
+      [
+        "total-files-size",
+        "264743"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:50.090000",
+    "snapshot_id": 1793035834211334322,
+    "parent_id": 9221685414632533110,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1793035834211334322-0-056fa644-0265-43d1-979e-d2359fc7fb11.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "127"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "127"
+      ],
+      [
+        "total-files-size",
+        "266847"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:51.217000",
+    "snapshot_id": 6888219065423196401,
+    "parent_id": 1793035834211334322,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6888219065423196401-0-e3f91f94-9057-4ff1-831f-6a93ef1a4844.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "128"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "128"
+      ],
+      [
+        "total-files-size",
+        "268951"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:54.106000",
+    "snapshot_id": 4044423683427720823,
+    "parent_id": 6888219065423196401,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4044423683427720823-0-68e930f5-9710-43a7-b575-eb1f1b2520f8.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "129"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "129"
+      ],
+      [
+        "total-files-size",
+        "271055"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:50:57.026000",
+    "snapshot_id": 6754967920978611952,
+    "parent_id": 4044423683427720823,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-6754967920978611952-0-713ac326-bfb8-4c72-a457-2167a20e0b44.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "130"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "130"
+      ],
+      [
+        "total-files-size",
+        "273159"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:00.791000",
+    "snapshot_id": 7094313932627959966,
+    "parent_id": 6754967920978611952,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7094313932627959966-0-108d693d-61ea-4bcc-931c-b24b214088d2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "131"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "131"
+      ],
+      [
+        "total-files-size",
+        "275263"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:02.288000",
+    "snapshot_id": 8856620118423327439,
+    "parent_id": 7094313932627959966,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8856620118423327439-0-73624fd3-523e-491b-b8a7-464ff8ee2a47.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "132"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "132"
+      ],
+      [
+        "total-files-size",
+        "277367"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:04.349000",
+    "snapshot_id": 1610844517010850177,
+    "parent_id": 8856620118423327439,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-1610844517010850177-0-d2961b8f-1519-495b-a7e1-1dcfb3a4c0d9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "133"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "133"
+      ],
+      [
+        "total-files-size",
+        "279451"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:06.520000",
+    "snapshot_id": 4577433236300012817,
+    "parent_id": 1610844517010850177,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4577433236300012817-0-dd8dc761-8f04-4b4c-b2dc-c684a25a995f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "134"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "134"
+      ],
+      [
+        "total-files-size",
+        "281555"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:09.586000",
+    "snapshot_id": 8377800545304441617,
+    "parent_id": 4577433236300012817,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-8377800545304441617-0-89d251bf-7b33-4162-ab2c-d40e5b6af171.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "135"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "135"
+      ],
+      [
+        "total-files-size",
+        "283639"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:14.709000",
+    "snapshot_id": 3558126691305944876,
+    "parent_id": 8377800545304441617,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3558126691305944876-0-de06163c-e66b-4299-ba6a-f8db8a6aff50.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "136"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "136"
+      ],
+      [
+        "total-files-size",
+        "285743"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:15.896000",
+    "snapshot_id": 9037853523243470539,
+    "parent_id": 3558126691305944876,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-9037853523243470539-0-c1fdcff6-2a2d-4c0e-98a4-dc3d979e30f4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "137"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "137"
+      ],
+      [
+        "total-files-size",
+        "287847"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:17.115000",
+    "snapshot_id": 4070659087118907935,
+    "parent_id": 9037853523243470539,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4070659087118907935-0-696e2675-23da-4fb3-99ab-26554ee9c6ba.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "138"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "138"
+      ],
+      [
+        "total-files-size",
+        "289951"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:20.067000",
+    "snapshot_id": 5770207176723255200,
+    "parent_id": 4070659087118907935,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5770207176723255200-0-01da62d4-622c-4c92-9d79-86fdccd9dd3a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "139"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "139"
+      ],
+      [
+        "total-files-size",
+        "292055"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:22.265000",
+    "snapshot_id": 695204007189928237,
+    "parent_id": 5770207176723255200,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-695204007189928237-0-f2a75feb-5f67-49a7-981f-5cb0c97faa10.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "140"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "140"
+      ],
+      [
+        "total-files-size",
+        "294139"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:23.665000",
+    "snapshot_id": 7959435073963521564,
+    "parent_id": 695204007189928237,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7959435073963521564-0-eb543924-af10-41af-89ca-508aa86fba5a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "141"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "141"
+      ],
+      [
+        "total-files-size",
+        "296243"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:25.248000",
+    "snapshot_id": 7524714529185682766,
+    "parent_id": 7959435073963521564,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-7524714529185682766-0-8a36fc88-25b8-4066-b017-c57291aa972c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "142"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "142"
+      ],
+      [
+        "total-files-size",
+        "298347"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:30.007000",
+    "snapshot_id": 5549485932354778396,
+    "parent_id": 7524714529185682766,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5549485932354778396-0-eb6b9ef4-eef0-4402-b9fa-62cdee450fa3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "143"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "143"
+      ],
+      [
+        "total-files-size",
+        "300440"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:32.033000",
+    "snapshot_id": 2005683123493660817,
+    "parent_id": 5549485932354778396,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-2005683123493660817-0-6895da6e-438f-4e0b-b8e9-4217e2087bfb.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "144"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "144"
+      ],
+      [
+        "total-files-size",
+        "302544"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:35.012000",
+    "snapshot_id": 5966253745351990762,
+    "parent_id": 2005683123493660817,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5966253745351990762-0-6818e207-09d4-4164-acbb-700026009f80.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "145"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "145"
+      ],
+      [
+        "total-files-size",
+        "304648"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:40.085000",
+    "snapshot_id": 3823383045130793726,
+    "parent_id": 5966253745351990762,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3823383045130793726-0-72bb0572-695d-4789-9170-5956f0910f1c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "146"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "146"
+      ],
+      [
+        "total-files-size",
+        "306752"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:41.121000",
+    "snapshot_id": 3476190193661025980,
+    "parent_id": 3823383045130793726,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3476190193661025980-0-27db3ffc-4126-4e76-931a-bffca16acf40.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "147"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "147"
+      ],
+      [
+        "total-files-size",
+        "308856"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:42.497000",
+    "snapshot_id": 5895563721601298542,
+    "parent_id": 3476190193661025980,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-5895563721601298542-0-6b696d10-1593-4792-8187-bf4b5da53da7.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "148"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "148"
+      ],
+      [
+        "total-files-size",
+        "310940"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:43.660000",
+    "snapshot_id": 3611876774533299440,
+    "parent_id": 5895563721601298542,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-3611876774533299440-0-6ecf8413-65ab-41ff-878b-66786cd3c3f9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "149"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "149"
+      ],
+      [
+        "total-files-size",
+        "313044"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-15 17:51:45.263000",
+    "snapshot_id": 4283613449697332197,
+    "parent_id": 3611876774533299440,
+    "operation": "append",
+    "manifest_list": "s3://iceberg-homework/warehouse/lab/streaming_answers/metadata/snap-4283613449697332197-0-73aeb1f2-512d-4cc9-a3f1-d737c872f689.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "150"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "150"
+      ],
+      [
+        "total-files-size",
+        "315148"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

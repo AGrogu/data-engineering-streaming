@@ -1,0 +1,10 @@
+{
+  "source_table": "lab.silver",
+  "source_rows": 3894,
+  "snapshot_id": 5924817279235240401,
+  "selected": 150,
+  "unique_descriptions": 150,
+  "unique_ids": 150,
+  "order": "published_at DESC, numeric vacancy_id DESC; exact description first; LIMIT 150",
+  "selection_sha256": "40ec1f4713463fdda3d7c4ae425aa21e9e8a98546f8bdcb0c8eb3f51be7f6f15"
+}

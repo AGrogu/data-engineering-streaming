@@ -1,0 +1,30 @@
+{
+  "table": "lab.streaming_answers",
+  "catalog": "lab_s3 (ДЗ №6)",
+  "snapshot_id": 4283613449697332197,
+  "rows": 150,
+  "unique_vacancy_ids": 150,
+  "missing": [],
+  "extra": [],
+  "duplicate_ids": {},
+  "valid_schema": true,
+  "export_columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "grade_counts": {
+    "middle": 103,
+    "senior": 27,
+    "junior": 8,
+    "lead": 12
+  },
+  "work_format_counts": {
+    "гибрид": 126,
+    "офис": 20,
+    "удалённо": 4
+  },
+  "restart_verified": true
+}

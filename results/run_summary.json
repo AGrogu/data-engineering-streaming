@@ -1,0 +1,10 @@
+{
+  "sent": 150,
+  "persisted": 150,
+  "elapsed_seconds": 5447.356821775436,
+  "pause_seconds": 787.4527769088745,
+  "rate_per_minute_including_pause": 1.6521774310842123,
+  "rate_per_minute_excluding_pause": 1.9313702413925389,
+  "started_epoch": 1797351661.325946,
+  "ended_epoch": 1797357108.682776
+}

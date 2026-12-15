@@ -1,0 +1,3 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-decision-v1 vacancies       0          75              150             75              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka

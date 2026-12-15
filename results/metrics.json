@@ -1,0 +1,1338 @@
+[
+  {
+    "at": "2026-12-15T16:21:04.512564+00:00",
+    "epoch": 1797351664.5125802,
+    "elapsed_seconds": 3.186634063720703,
+    "persisted": 0,
+    "sent_minus_persisted": 150,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          -               150             -               rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:21:18.249522+00:00",
+    "epoch": 1797351678.249536,
+    "elapsed_seconds": 16.923590898513794,
+    "persisted": 0,
+    "sent_minus_persisted": 150,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          -               150             -               rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:21:32.204576+00:00",
+    "epoch": 1797351692.204594,
+    "elapsed_seconds": 30.878647804260254,
+    "persisted": 0,
+    "sent_minus_persisted": 150,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          1               150             149             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:21:45.320793+00:00",
+    "epoch": 1797351705.320809,
+    "elapsed_seconds": 43.9948627948761,
+    "persisted": 2,
+    "sent_minus_persisted": 148,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          2               150             148             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:21:58.348396+00:00",
+    "epoch": 1797351718.3484101,
+    "elapsed_seconds": 57.02246403694153,
+    "persisted": 2,
+    "sent_minus_persisted": 148,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          2               150             148             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:22:12.113925+00:00",
+    "epoch": 1797351732.11394,
+    "elapsed_seconds": 70.78799486160278,
+    "persisted": 3,
+    "sent_minus_persisted": 147,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          3               150             147             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:22:25.887590+00:00",
+    "epoch": 1797351745.887606,
+    "elapsed_seconds": 84.56166100502014,
+    "persisted": 3,
+    "sent_minus_persisted": 147,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          3               150             147             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:22:38.638218+00:00",
+    "epoch": 1797351758.6382358,
+    "elapsed_seconds": 97.31228971481323,
+    "persisted": 4,
+    "sent_minus_persisted": 146,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          4               150             146             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:22:52.530184+00:00",
+    "epoch": 1797351772.530198,
+    "elapsed_seconds": 111.20425200462341,
+    "persisted": 4,
+    "sent_minus_persisted": 146,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          4               150             146             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:23:07.040212+00:00",
+    "epoch": 1797351787.040226,
+    "elapsed_seconds": 125.71427989006042,
+    "persisted": 4,
+    "sent_minus_persisted": 146,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          5               150             145             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:23:20.677598+00:00",
+    "epoch": 1797351800.677612,
+    "elapsed_seconds": 139.35166597366333,
+    "persisted": 5,
+    "sent_minus_persisted": 145,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          5               150             145             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:23:33.752112+00:00",
+    "epoch": 1797351813.752127,
+    "elapsed_seconds": 152.4261817932129,
+    "persisted": 5,
+    "sent_minus_persisted": 145,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          5               150             145             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:23:47.455866+00:00",
+    "epoch": 1797351827.455882,
+    "elapsed_seconds": 166.12993693351746,
+    "persisted": 6,
+    "sent_minus_persisted": 144,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          6               150             144             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:24:00.259841+00:00",
+    "epoch": 1797351840.259858,
+    "elapsed_seconds": 178.93391275405884,
+    "persisted": 6,
+    "sent_minus_persisted": 144,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          6               150             144             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:24:13.827071+00:00",
+    "epoch": 1797351853.827086,
+    "elapsed_seconds": 192.50113987922668,
+    "persisted": 6,
+    "sent_minus_persisted": 144,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          7               150             143             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:24:27.228551+00:00",
+    "epoch": 1797351867.228565,
+    "elapsed_seconds": 205.90261888504028,
+    "persisted": 8,
+    "sent_minus_persisted": 142,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          8               150             142             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:24:39.811590+00:00",
+    "epoch": 1797351879.8116028,
+    "elapsed_seconds": 218.48565673828125,
+    "persisted": 8,
+    "sent_minus_persisted": 142,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          8               150             142             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:24:53.616608+00:00",
+    "epoch": 1797351893.616622,
+    "elapsed_seconds": 232.29067587852478,
+    "persisted": 8,
+    "sent_minus_persisted": 142,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          9               150             141             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:25:08.014591+00:00",
+    "epoch": 1797351908.014604,
+    "elapsed_seconds": 246.6886579990387,
+    "persisted": 9,
+    "sent_minus_persisted": 141,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          9               150             141             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:25:21.881892+00:00",
+    "epoch": 1797351921.881906,
+    "elapsed_seconds": 260.55595993995667,
+    "persisted": 10,
+    "sent_minus_persisted": 140,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          10              150             140             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:25:35.480879+00:00",
+    "epoch": 1797351935.4808939,
+    "elapsed_seconds": 274.15494775772095,
+    "persisted": 10,
+    "sent_minus_persisted": 140,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          10              150             140             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:25:48.278711+00:00",
+    "epoch": 1797351948.278728,
+    "elapsed_seconds": 286.952782869339,
+    "persisted": 11,
+    "sent_minus_persisted": 139,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          11              150             139             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:26:02.100194+00:00",
+    "epoch": 1797351962.10021,
+    "elapsed_seconds": 300.77426385879517,
+    "persisted": 12,
+    "sent_minus_persisted": 138,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          12              150             138             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:26:15.451703+00:00",
+    "epoch": 1797351975.45172,
+    "elapsed_seconds": 314.12577390670776,
+    "persisted": 12,
+    "sent_minus_persisted": 138,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          12              150             138             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:26:29.306177+00:00",
+    "epoch": 1797351989.3061938,
+    "elapsed_seconds": 327.98024892807007,
+    "persisted": 13,
+    "sent_minus_persisted": 137,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          13              150             137             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:26:42.750945+00:00",
+    "epoch": 1797352002.750958,
+    "elapsed_seconds": 341.42501187324524,
+    "persisted": 13,
+    "sent_minus_persisted": 137,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          14              150             136             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:26:56.748667+00:00",
+    "epoch": 1797352016.748683,
+    "elapsed_seconds": 355.42273688316345,
+    "persisted": 14,
+    "sent_minus_persisted": 136,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          14              150             136             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:27:11.372289+00:00",
+    "epoch": 1797352031.372304,
+    "elapsed_seconds": 370.04635882377625,
+    "persisted": 14,
+    "sent_minus_persisted": 136,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          14              150             136             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:27:25.227474+00:00",
+    "epoch": 1797352045.227489,
+    "elapsed_seconds": 383.9015438556671,
+    "persisted": 15,
+    "sent_minus_persisted": 135,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          15              150             135             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:27:38.604059+00:00",
+    "epoch": 1797352058.604075,
+    "elapsed_seconds": 397.278128862381,
+    "persisted": 15,
+    "sent_minus_persisted": 135,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          15              150             135             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:27:52.300520+00:00",
+    "epoch": 1797352072.300534,
+    "elapsed_seconds": 410.9745879173279,
+    "persisted": 16,
+    "sent_minus_persisted": 134,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          16              150             134             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:28:05.916655+00:00",
+    "epoch": 1797352085.9166698,
+    "elapsed_seconds": 424.59072375297546,
+    "persisted": 16,
+    "sent_minus_persisted": 134,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          16              150             134             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:28:19.435507+00:00",
+    "epoch": 1797352099.4355211,
+    "elapsed_seconds": 438.10957503318787,
+    "persisted": 16,
+    "sent_minus_persisted": 134,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          17              150             133             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:28:33.844864+00:00",
+    "epoch": 1797352113.8448799,
+    "elapsed_seconds": 452.5189347267151,
+    "persisted": 17,
+    "sent_minus_persisted": 133,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          17              150             133             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:28:47.715597+00:00",
+    "epoch": 1797352127.715611,
+    "elapsed_seconds": 466.38966488838196,
+    "persisted": 18,
+    "sent_minus_persisted": 132,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          18              150             132             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:29:02.048296+00:00",
+    "epoch": 1797352142.048312,
+    "elapsed_seconds": 480.72236585617065,
+    "persisted": 18,
+    "sent_minus_persisted": 132,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          18              150             132             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:29:16.138085+00:00",
+    "epoch": 1797352156.1381,
+    "elapsed_seconds": 494.81215381622314,
+    "persisted": 18,
+    "sent_minus_persisted": 132,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          18              150             132             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:29:29.587561+00:00",
+    "epoch": 1797352169.587574,
+    "elapsed_seconds": 508.2616288661957,
+    "persisted": 18,
+    "sent_minus_persisted": 132,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          19              150             131             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:29:44.443857+00:00",
+    "epoch": 1797352184.443871,
+    "elapsed_seconds": 523.1179249286652,
+    "persisted": 19,
+    "sent_minus_persisted": 131,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          19              150             131             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:29:58.180518+00:00",
+    "epoch": 1797352198.180531,
+    "elapsed_seconds": 536.8545858860016,
+    "persisted": 19,
+    "sent_minus_persisted": 131,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          19              150             131             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:30:12.087038+00:00",
+    "epoch": 1797352212.087052,
+    "elapsed_seconds": 550.7611060142517,
+    "persisted": 19,
+    "sent_minus_persisted": 131,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          20              150             130             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:30:25.507639+00:00",
+    "epoch": 1797352225.507658,
+    "elapsed_seconds": 564.1817119121552,
+    "persisted": 20,
+    "sent_minus_persisted": 130,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          20              150             130             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:30:39.343012+00:00",
+    "epoch": 1797352239.343028,
+    "elapsed_seconds": 578.0170819759369,
+    "persisted": 21,
+    "sent_minus_persisted": 129,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          21              150             129             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:30:53.292568+00:00",
+    "epoch": 1797352253.292583,
+    "elapsed_seconds": 591.9666368961334,
+    "persisted": 21,
+    "sent_minus_persisted": 129,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          21              150             129             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:31:08.209402+00:00",
+    "epoch": 1797352268.209416,
+    "elapsed_seconds": 606.8834698200226,
+    "persisted": 21,
+    "sent_minus_persisted": 129,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          21              150             129             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:31:22.034418+00:00",
+    "epoch": 1797352282.034431,
+    "elapsed_seconds": 620.7084858417511,
+    "persisted": 22,
+    "sent_minus_persisted": 128,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          22              150             128             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:31:35.496133+00:00",
+    "epoch": 1797352295.4961479,
+    "elapsed_seconds": 634.1702017784119,
+    "persisted": 22,
+    "sent_minus_persisted": 128,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          22              150             128             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:31:49.149391+00:00",
+    "epoch": 1797352309.149406,
+    "elapsed_seconds": 647.8234598636627,
+    "persisted": 22,
+    "sent_minus_persisted": 128,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          22              150             128             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:32:03.269513+00:00",
+    "epoch": 1797352323.269529,
+    "elapsed_seconds": 661.9435830116272,
+    "persisted": 22,
+    "sent_minus_persisted": 128,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          23              150             127             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:32:17.019933+00:00",
+    "epoch": 1797352337.019948,
+    "elapsed_seconds": 675.6940019130707,
+    "persisted": 23,
+    "sent_minus_persisted": 127,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          23              150             127             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:32:31.489562+00:00",
+    "epoch": 1797352351.4895911,
+    "elapsed_seconds": 690.163645029068,
+    "persisted": 23,
+    "sent_minus_persisted": 127,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          23              150             127             rdkafka-f6ec372b-6d86-4c32-bd45-cb082f26cca6 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T16:58:16.107726+00:00",
+    "epoch": 1797353896.1077518,
+    "elapsed_seconds": 2234.781806945801,
+    "persisted": 24,
+    "sent_minus_persisted": 126,
+    "kafka_group_describe": "permission denied while trying to connect to the docker API at unix:///Users/macbook/.docker/run/docker.sock\n"
+  },
+  {
+    "at": "2026-12-15T17:05:55.914588+00:00",
+    "epoch": 1797354355.9146082,
+    "elapsed_seconds": 2694.588662147522,
+    "persisted": 24,
+    "sent_minus_persisted": 126,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          24              150             126             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:06:11.141057+00:00",
+    "epoch": 1797354371.1410758,
+    "elapsed_seconds": 2709.8151297569275,
+    "persisted": 24,
+    "sent_minus_persisted": 126,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          24              150             126             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:06:25.703786+00:00",
+    "epoch": 1797354385.703799,
+    "elapsed_seconds": 2724.3778529167175,
+    "persisted": 24,
+    "sent_minus_persisted": 126,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          24              150             126             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:06:39.287777+00:00",
+    "epoch": 1797354399.287791,
+    "elapsed_seconds": 2737.961844921112,
+    "persisted": 25,
+    "sent_minus_persisted": 125,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          25              150             125             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:06:54.617792+00:00",
+    "epoch": 1797354414.617804,
+    "elapsed_seconds": 2753.2918589115143,
+    "persisted": 25,
+    "sent_minus_persisted": 125,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          25              150             125             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:07:09.910267+00:00",
+    "epoch": 1797354429.910282,
+    "elapsed_seconds": 2768.5843358039856,
+    "persisted": 25,
+    "sent_minus_persisted": 125,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:07:24.024297+00:00",
+    "epoch": 1797354444.024309,
+    "elapsed_seconds": 2782.698362827301,
+    "persisted": 26,
+    "sent_minus_persisted": 124,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:07:40.028960+00:00",
+    "epoch": 1797354460.0289762,
+    "elapsed_seconds": 2798.7030301094055,
+    "persisted": 26,
+    "sent_minus_persisted": 124,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:07:54.761342+00:00",
+    "epoch": 1797354474.761358,
+    "elapsed_seconds": 2813.4354119300842,
+    "persisted": 26,
+    "sent_minus_persisted": 124,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:08:10.530646+00:00",
+    "epoch": 1797354490.530659,
+    "elapsed_seconds": 2829.204712867737,
+    "persisted": 26,
+    "sent_minus_persisted": 124,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:08:25.428255+00:00",
+    "epoch": 1797354505.428268,
+    "elapsed_seconds": 2844.1023218631744,
+    "persisted": 26,
+    "sent_minus_persisted": 124,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          26              150             124             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:08:42.275965+00:00",
+    "epoch": 1797354522.275977,
+    "elapsed_seconds": 2860.9500308036804,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:08:59.573993+00:00",
+    "epoch": 1797354539.574037,
+    "elapsed_seconds": 2878.248090982437,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:09:15.476825+00:00",
+    "epoch": 1797354555.476842,
+    "elapsed_seconds": 2894.150895833969,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:09:32.625426+00:00",
+    "epoch": 1797354572.625442,
+    "elapsed_seconds": 2911.29949593544,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:09:49.200591+00:00",
+    "epoch": 1797354589.2006059,
+    "elapsed_seconds": 2927.8746597766876,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:10:06.797422+00:00",
+    "epoch": 1797354606.7974389,
+    "elapsed_seconds": 2945.471492767334,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          27              150             123             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:10:26.544652+00:00",
+    "epoch": 1797354626.544666,
+    "elapsed_seconds": 2965.218719959259,
+    "persisted": 27,
+    "sent_minus_persisted": 123,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:10:47.926836+00:00",
+    "epoch": 1797354647.926851,
+    "elapsed_seconds": 2986.600904941559,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:11:07.286520+00:00",
+    "epoch": 1797354667.286579,
+    "elapsed_seconds": 3005.960632801056,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-1bb42198-84f4-4194-bd7e-9e2542c9f578 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:11:32.873103+00:00",
+    "epoch": 1797354692.873136,
+    "elapsed_seconds": 3031.547189950943,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:11:49.938048+00:00",
+    "epoch": 1797354709.9380648,
+    "elapsed_seconds": 3048.6121187210083,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:12:05.042193+00:00",
+    "epoch": 1797354725.042207,
+    "elapsed_seconds": 3063.716260910034,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:12:17.352504+00:00",
+    "epoch": 1797354737.3525188,
+    "elapsed_seconds": 3076.026572704315,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:12:29.020186+00:00",
+    "epoch": 1797354749.020202,
+    "elapsed_seconds": 3087.6942570209503,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:12:40.922566+00:00",
+    "epoch": 1797354760.9226072,
+    "elapsed_seconds": 3099.596661090851,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:12:52.681138+00:00",
+    "epoch": 1797354772.681152,
+    "elapsed_seconds": 3111.355206012726,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:13:04.306451+00:00",
+    "epoch": 1797354784.306465,
+    "elapsed_seconds": 3122.9805200099945,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          28              150             122             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:13:16.030953+00:00",
+    "epoch": 1797354796.030968,
+    "elapsed_seconds": 3134.7050218582153,
+    "persisted": 28,
+    "sent_minus_persisted": 122,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          29              150             121             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:13:27.875279+00:00",
+    "epoch": 1797354807.875293,
+    "elapsed_seconds": 3146.549346923828,
+    "persisted": 29,
+    "sent_minus_persisted": 121,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          29              150             121             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:13:42.249016+00:00",
+    "epoch": 1797354822.249032,
+    "elapsed_seconds": 3160.9230868816376,
+    "persisted": 29,
+    "sent_minus_persisted": 121,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          29              150             121             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:13:54.033187+00:00",
+    "epoch": 1797354834.033202,
+    "elapsed_seconds": 3172.7072558403015,
+    "persisted": 30,
+    "sent_minus_persisted": 120,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          30              150             120             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:14:05.800194+00:00",
+    "epoch": 1797354845.8002272,
+    "elapsed_seconds": 3184.4742810726166,
+    "persisted": 30,
+    "sent_minus_persisted": 120,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          30              150             120             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:14:17.531577+00:00",
+    "epoch": 1797354857.531589,
+    "elapsed_seconds": 3196.205642938614,
+    "persisted": 31,
+    "sent_minus_persisted": 119,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          31              150             119             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:14:29.329031+00:00",
+    "epoch": 1797354869.3290439,
+    "elapsed_seconds": 3208.003098964691,
+    "persisted": 31,
+    "sent_minus_persisted": 119,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          31              150             119             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:14:42.077796+00:00",
+    "epoch": 1797354882.0778081,
+    "elapsed_seconds": 3220.751862049103,
+    "persisted": 32,
+    "sent_minus_persisted": 118,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          32              150             118             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:14:54.072081+00:00",
+    "epoch": 1797354894.072093,
+    "elapsed_seconds": 3232.746146917343,
+    "persisted": 32,
+    "sent_minus_persisted": 118,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          32              150             118             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:15:06.216374+00:00",
+    "epoch": 1797354906.2163851,
+    "elapsed_seconds": 3244.8904390335083,
+    "persisted": 32,
+    "sent_minus_persisted": 118,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          33              150             117             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:15:23.271353+00:00",
+    "epoch": 1797354923.271366,
+    "elapsed_seconds": 3261.9454197883606,
+    "persisted": 33,
+    "sent_minus_persisted": 117,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          33              150             117             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:15:51.934968+00:00",
+    "epoch": 1797354951.934984,
+    "elapsed_seconds": 3290.609037876129,
+    "persisted": 33,
+    "sent_minus_persisted": 117,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          33              150             117             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:16:13.973328+00:00",
+    "epoch": 1797354973.9733481,
+    "elapsed_seconds": 3312.647402048111,
+    "persisted": 33,
+    "sent_minus_persisted": 117,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          33              150             117             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:16:36.953312+00:00",
+    "epoch": 1797354996.9533281,
+    "elapsed_seconds": 3335.627382040024,
+    "persisted": 34,
+    "sent_minus_persisted": 116,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          34              150             116             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:16:57.914288+00:00",
+    "epoch": 1797355017.914303,
+    "elapsed_seconds": 3356.5883569717407,
+    "persisted": 34,
+    "sent_minus_persisted": 116,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          34              150             116             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:17:17.530680+00:00",
+    "epoch": 1797355037.5306938,
+    "elapsed_seconds": 3376.2047476768494,
+    "persisted": 34,
+    "sent_minus_persisted": 116,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          34              150             116             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:17:41.325891+00:00",
+    "epoch": 1797355061.325906,
+    "elapsed_seconds": 3399.9999599456787,
+    "persisted": 34,
+    "sent_minus_persisted": 116,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          35              150             115             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:18:05.352383+00:00",
+    "epoch": 1797355085.352397,
+    "elapsed_seconds": 3424.026452064514,
+    "persisted": 35,
+    "sent_minus_persisted": 115,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          35              150             115             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:18:28.949671+00:00",
+    "epoch": 1797355108.949687,
+    "elapsed_seconds": 3447.6237409114838,
+    "persisted": 35,
+    "sent_minus_persisted": 115,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          35              150             115             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:18:52.481212+00:00",
+    "epoch": 1797355132.481229,
+    "elapsed_seconds": 3471.1552839279175,
+    "persisted": 35,
+    "sent_minus_persisted": 115,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          35              150             115             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:19:17.948239+00:00",
+    "epoch": 1797355157.948256,
+    "elapsed_seconds": 3496.622309923172,
+    "persisted": 35,
+    "sent_minus_persisted": 115,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          36              150             114             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:19:41.833385+00:00",
+    "epoch": 1797355181.833397,
+    "elapsed_seconds": 3520.5074520111084,
+    "persisted": 36,
+    "sent_minus_persisted": 114,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          36              150             114             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:20:05.055812+00:00",
+    "epoch": 1797355205.0558221,
+    "elapsed_seconds": 3543.7298760414124,
+    "persisted": 36,
+    "sent_minus_persisted": 114,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          36              150             114             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:20:32.970922+00:00",
+    "epoch": 1797355232.9709702,
+    "elapsed_seconds": 3571.645024061203,
+    "persisted": 36,
+    "sent_minus_persisted": 114,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          36              150             114             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:20:53.355552+00:00",
+    "epoch": 1797355253.355565,
+    "elapsed_seconds": 3592.0296189785004,
+    "persisted": 36,
+    "sent_minus_persisted": 114,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          36              150             114             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:21:16.460706+00:00",
+    "epoch": 1797355276.460719,
+    "elapsed_seconds": 3615.134773015976,
+    "persisted": 37,
+    "sent_minus_persisted": 113,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          37              150             113             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:21:37.999324+00:00",
+    "epoch": 1797355297.999337,
+    "elapsed_seconds": 3636.6733918190002,
+    "persisted": 37,
+    "sent_minus_persisted": 113,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          37              150             113             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:21:56.650241+00:00",
+    "epoch": 1797355316.650254,
+    "elapsed_seconds": 3655.3243079185486,
+    "persisted": 37,
+    "sent_minus_persisted": 113,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          37              150             113             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:22:17.465268+00:00",
+    "epoch": 1797355337.465284,
+    "elapsed_seconds": 3676.13933801651,
+    "persisted": 38,
+    "sent_minus_persisted": 112,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          38              150             112             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:22:41.408042+00:00",
+    "epoch": 1797355361.408059,
+    "elapsed_seconds": 3700.082112789154,
+    "persisted": 38,
+    "sent_minus_persisted": 112,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          38              150             112             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:23:06.806066+00:00",
+    "epoch": 1797355386.80608,
+    "elapsed_seconds": 3725.480134010315,
+    "persisted": 38,
+    "sent_minus_persisted": 112,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          38              150             112             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:23:28.906246+00:00",
+    "epoch": 1797355408.90626,
+    "elapsed_seconds": 3747.5803139209747,
+    "persisted": 38,
+    "sent_minus_persisted": 112,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          38              150             112             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:23:52.878199+00:00",
+    "epoch": 1797355432.8782148,
+    "elapsed_seconds": 3771.552269935608,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:24:16.099317+00:00",
+    "epoch": 1797355456.099332,
+    "elapsed_seconds": 3794.773386001587,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:24:39.418974+00:00",
+    "epoch": 1797355479.418986,
+    "elapsed_seconds": 3818.0930409431458,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:25:02.919996+00:00",
+    "epoch": 1797355502.92001,
+    "elapsed_seconds": 3841.5940639972687,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:25:21.548290+00:00",
+    "epoch": 1797355521.548306,
+    "elapsed_seconds": 3860.222359895706,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:25:41.703711+00:00",
+    "epoch": 1797355541.703726,
+    "elapsed_seconds": 3880.3777799606323,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:26:05.859622+00:00",
+    "epoch": 1797355565.859636,
+    "elapsed_seconds": 3904.5336899757385,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:26:25.680967+00:00",
+    "epoch": 1797355585.680981,
+    "elapsed_seconds": 3924.355034828186,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          39              150             111             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:26:52.712612+00:00",
+    "epoch": 1797355612.712627,
+    "elapsed_seconds": 3951.386680841446,
+    "persisted": 39,
+    "sent_minus_persisted": 111,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          40              150             110             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:27:13.814695+00:00",
+    "epoch": 1797355633.814711,
+    "elapsed_seconds": 3972.488765001297,
+    "persisted": 40,
+    "sent_minus_persisted": 110,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          40              150             110             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:27:36.726248+00:00",
+    "epoch": 1797355656.726295,
+    "elapsed_seconds": 3995.4003489017487,
+    "persisted": 40,
+    "sent_minus_persisted": 110,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          40              150             110             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:28:01.047177+00:00",
+    "epoch": 1797355681.04719,
+    "elapsed_seconds": 4019.7212450504303,
+    "persisted": 40,
+    "sent_minus_persisted": 110,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          40              150             110             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:28:24.420323+00:00",
+    "epoch": 1797355704.420352,
+    "elapsed_seconds": 4043.094405889511,
+    "persisted": 40,
+    "sent_minus_persisted": 110,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          40              150             110             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:28:48.029538+00:00",
+    "epoch": 1797355728.029551,
+    "elapsed_seconds": 4066.7036061286926,
+    "persisted": 40,
+    "sent_minus_persisted": 110,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          41              150             109             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:29:12.764764+00:00",
+    "epoch": 1797355752.7648342,
+    "elapsed_seconds": 4091.438889026642,
+    "persisted": 41,
+    "sent_minus_persisted": 109,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          41              150             109             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:29:36.697822+00:00",
+    "epoch": 1797355776.697838,
+    "elapsed_seconds": 4115.371891975403,
+    "persisted": 41,
+    "sent_minus_persisted": 109,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          41              150             109             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:30:01.297732+00:00",
+    "epoch": 1797355801.297747,
+    "elapsed_seconds": 4139.971800804138,
+    "persisted": 41,
+    "sent_minus_persisted": 109,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          41              150             109             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:30:26.803364+00:00",
+    "epoch": 1797355826.803379,
+    "elapsed_seconds": 4165.477432966232,
+    "persisted": 42,
+    "sent_minus_persisted": 108,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          42              150             108             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:30:51.692675+00:00",
+    "epoch": 1797355851.692694,
+    "elapsed_seconds": 4190.36674785614,
+    "persisted": 42,
+    "sent_minus_persisted": 108,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          42              150             108             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:31:16.430025+00:00",
+    "epoch": 1797355876.430042,
+    "elapsed_seconds": 4215.104096889496,
+    "persisted": 42,
+    "sent_minus_persisted": 108,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          43              150             107             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:31:42.542184+00:00",
+    "epoch": 1797355902.5422,
+    "elapsed_seconds": 4241.216253995895,
+    "persisted": 43,
+    "sent_minus_persisted": 107,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          43              150             107             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:32:07.538422+00:00",
+    "epoch": 1797355927.5384881,
+    "elapsed_seconds": 4266.212542057037,
+    "persisted": 43,
+    "sent_minus_persisted": 107,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          43              150             107             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:32:32.060802+00:00",
+    "epoch": 1797355952.0608158,
+    "elapsed_seconds": 4290.734869718552,
+    "persisted": 43,
+    "sent_minus_persisted": 107,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          43              150             107             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:32:58.643690+00:00",
+    "epoch": 1797355978.6437042,
+    "elapsed_seconds": 4317.317759037018,
+    "persisted": 43,
+    "sent_minus_persisted": 107,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          44              150             106             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:33:23.871654+00:00",
+    "epoch": 1797356003.871663,
+    "elapsed_seconds": 4342.545717000961,
+    "persisted": 44,
+    "sent_minus_persisted": 106,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          44              150             106             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:33:42.720281+00:00",
+    "epoch": 1797356022.7203588,
+    "elapsed_seconds": 4361.394412755966,
+    "persisted": 44,
+    "sent_minus_persisted": 106,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          44              150             106             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n\nWarning: Consumer group 'hw7-decision-v1' is rebalancing.\n"
+  },
+  {
+    "at": "2026-12-15T17:34:04.529805+00:00",
+    "epoch": 1797356044.529829,
+    "elapsed_seconds": 4383.203883886337,
+    "persisted": 44,
+    "sent_minus_persisted": 106,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          44              150             106             rdkafka-c2b2cda1-8afb-40a6-9ac1-7ecb1acf56d9 /172.24.0.1     rdkafka\n\nWarning: Consumer group 'hw7-decision-v1' is rebalancing.\n"
+  },
+  {
+    "at": "2026-12-15T17:34:31.517855+00:00",
+    "epoch": 1797356071.517872,
+    "elapsed_seconds": 4410.191926002502,
+    "persisted": 44,
+    "sent_minus_persisted": 106,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          51              150             99              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:34:48.171085+00:00",
+    "epoch": 1797356088.171108,
+    "elapsed_seconds": 4426.845161914825,
+    "persisted": 50,
+    "sent_minus_persisted": 100,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          57              150             93              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:35:01.767500+00:00",
+    "epoch": 1797356101.7675211,
+    "elapsed_seconds": 4440.441576004028,
+    "persisted": 61,
+    "sent_minus_persisted": 89,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          63              150             87              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:35:15.246777+00:00",
+    "epoch": 1797356115.246793,
+    "elapsed_seconds": 4453.920846939087,
+    "persisted": 66,
+    "sent_minus_persisted": 84,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          67              150             83              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:35:28.974517+00:00",
+    "epoch": 1797356128.9745321,
+    "elapsed_seconds": 4467.648586988449,
+    "persisted": 72,
+    "sent_minus_persisted": 78,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          74              150             76              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:35:41.949169+00:00",
+    "epoch": 1797356141.9491851,
+    "elapsed_seconds": 4480.623239040375,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:35:55.075173+00:00",
+    "epoch": 1797356155.075191,
+    "elapsed_seconds": 4493.74924492836,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:36:08.251219+00:00",
+    "epoch": 1797356168.2512388,
+    "elapsed_seconds": 4506.925293922424,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:36:21.124139+00:00",
+    "epoch": 1797356181.1241531,
+    "elapsed_seconds": 4519.798207044601,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              -               -               -\n\nConsumer group 'hw7-decision-v1' has no active members.\n"
+  },
+  {
+    "at": "2026-12-15T17:36:34.222228+00:00",
+    "epoch": 1797356194.2222452,
+    "elapsed_seconds": 4532.896299123764,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              -               -               -\n\nConsumer group 'hw7-decision-v1' has no active members.\n"
+  },
+  {
+    "at": "2026-12-15T17:36:47.253480+00:00",
+    "epoch": 1797356207.253495,
+    "elapsed_seconds": 4545.9275488853455,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              -               -               -\n\nConsumer group 'hw7-decision-v1' has no active members.\n"
+  },
+  {
+    "at": "2026-12-15T17:37:00.601626+00:00",
+    "epoch": 1797356220.6016378,
+    "elapsed_seconds": 4559.275691747665,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              -               -               -\n\nConsumer group 'hw7-decision-v1' has no active members.\n"
+  },
+  {
+    "at": "2026-12-15T17:37:13.717109+00:00",
+    "epoch": 1797356233.7171268,
+    "elapsed_seconds": 4572.391180753708,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              -               -               -\n\nConsumer group 'hw7-decision-v1' has no active members.\n"
+  },
+  {
+    "at": "2026-12-15T17:48:42.935534+00:00",
+    "epoch": 1797356922.9355562,
+    "elapsed_seconds": 5261.609610080719,
+    "persisted": 75,
+    "sent_minus_persisted": 75,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          78              150             72              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:48:56.379001+00:00",
+    "epoch": 1797356936.379016,
+    "elapsed_seconds": 5275.053069829941,
+    "persisted": 81,
+    "sent_minus_persisted": 69,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          83              150             67              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:49:10.326484+00:00",
+    "epoch": 1797356950.326504,
+    "elapsed_seconds": 5289.000557899475,
+    "persisted": 86,
+    "sent_minus_persisted": 64,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          90              150             60              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:49:23.610888+00:00",
+    "epoch": 1797356963.610909,
+    "elapsed_seconds": 5302.284963846207,
+    "persisted": 96,
+    "sent_minus_persisted": 54,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          97              150             53              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:49:36.570382+00:00",
+    "epoch": 1797356976.570406,
+    "elapsed_seconds": 5315.244460821152,
+    "persisted": 99,
+    "sent_minus_persisted": 51,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          101             150             49              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:49:50.086080+00:00",
+    "epoch": 1797356990.0861351,
+    "elapsed_seconds": 5328.7601890563965,
+    "persisted": 106,
+    "sent_minus_persisted": 44,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          107             150             43              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:50:03.238848+00:00",
+    "epoch": 1797357003.2388659,
+    "elapsed_seconds": 5341.91291975975,
+    "persisted": 111,
+    "sent_minus_persisted": 39,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          112             150             38              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:50:16.590747+00:00",
+    "epoch": 1797357016.590764,
+    "elapsed_seconds": 5355.264818906784,
+    "persisted": 115,
+    "sent_minus_persisted": 35,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          116             150             34              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:50:29.866872+00:00",
+    "epoch": 1797357029.866888,
+    "elapsed_seconds": 5368.540942907333,
+    "persisted": 120,
+    "sent_minus_persisted": 30,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          121             150             29              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:50:43.530498+00:00",
+    "epoch": 1797357043.530516,
+    "elapsed_seconds": 5382.204569816589,
+    "persisted": 123,
+    "sent_minus_persisted": 27,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          125             150             25              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:50:57.037568+00:00",
+    "epoch": 1797357057.0375848,
+    "elapsed_seconds": 5395.711638689041,
+    "persisted": 128,
+    "sent_minus_persisted": 22,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          130             150             20              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:51:10.521749+00:00",
+    "epoch": 1797357070.5217888,
+    "elapsed_seconds": 5409.19584274292,
+    "persisted": 134,
+    "sent_minus_persisted": 16,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          135             150             15              rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:51:23.895282+00:00",
+    "epoch": 1797357083.895304,
+    "elapsed_seconds": 5422.569357872009,
+    "persisted": 139,
+    "sent_minus_persisted": 11,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          141             150             9               rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:51:37.682400+00:00",
+    "epoch": 1797357097.682419,
+    "elapsed_seconds": 5436.356472969055,
+    "persisted": 144,
+    "sent_minus_persisted": 6,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          146             150             4               rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  },
+  {
+    "at": "2026-12-15T17:51:53.594986+00:00",
+    "epoch": 1797357108.682776,
+    "elapsed_seconds": 5447.356821775436,
+    "persisted": 150,
+    "sent_minus_persisted": 0,
+    "kafka_group_describe": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          150             150             0               rdkafka-3de7758c-4085-4863-8024-6226d09f02de /172.24.0.1     rdkafka\n"
+  }
+]

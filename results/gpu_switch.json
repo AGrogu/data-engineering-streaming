@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-15T17:33:24.599357+00:00",
+  "source": "same qwen2.5:3b weights; native Ollama 0.40.22",
+  "num_gpu": 99,
+  "num_thread": 8,
+  "last_sink_line": "{\"at\": \"2026-12-15T17:32:50.414732+00:00\", \"event\": \"persisted\", \"vacancy_id\": 106133280, \"total\": 44, \"answer_offset\": 86, \"snapshot\": 290536429701216865}",
+  "test": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-15T17:27:57.237817Z",
+    "message": {
+      "role": "assistant",
+      "content": "Дистрилаборатория"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1752838542,
+    "load_duration": 1353661958,
+    "prompt_eval_count": 51,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 314837000,
+    "eval_count": 9,
+    "eval_duration": 80735000
+  }
+}

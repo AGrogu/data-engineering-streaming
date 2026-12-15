@@ -1,0 +1,164 @@
+%4|1797351658.438|GETPID|rdkafka#producer-2| [thrd:main]: Failed to acquire transactional PID from broker TxnCoordinator/1: Broker: Not coordinator: retrying
+%4|1797351658.929|GETPID|rdkafka#producer-2| [thrd:main]: Failed to acquire transactional PID from broker TxnCoordinator/1: Broker: Coordinator load in progress: retrying
+{"at": "2026-12-15T16:20:59.452864+00:00", "event": "decision_started", "group": "hw7-decision-v1", "chunked": true}
+{"at": "2026-12-15T16:21:01.401814+00:00", "event": "processing", "vacancy_id": 107275588, "input_offset": 0}
+{"at": "2026-12-15T16:21:26.080609+00:00", "event": "answered", "vacancy_id": 107275588, "input_offset": 0, "seconds": 24.67878504199325, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:21:26.083059+00:00", "event": "processing", "vacancy_id": 107158361, "input_offset": 1}
+{"at": "2026-12-15T16:21:41.297599+00:00", "event": "answered", "vacancy_id": 107158361, "input_offset": 1, "seconds": 15.21453270802158, "grade": "junior", "work_format": "офис"}
+{"at": "2026-12-15T16:21:41.299802+00:00", "event": "processing", "vacancy_id": 107157520, "input_offset": 2}
+{"at": "2026-12-15T16:21:57.977157+00:00", "event": "answered", "vacancy_id": 107157520, "input_offset": 2, "seconds": 16.677346375014167, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:21:57.979974+00:00", "event": "processing", "vacancy_id": 107156802, "input_offset": 3}
+{"at": "2026-12-15T16:22:29.516943+00:00", "event": "answered", "vacancy_id": 107156802, "input_offset": 3, "seconds": 31.53695937502198, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:22:29.520019+00:00", "event": "processing", "vacancy_id": 107154503, "input_offset": 4}
+{"at": "2026-12-15T16:22:58.544236+00:00", "event": "answered", "vacancy_id": 107154503, "input_offset": 4, "seconds": 29.024209707975388, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T16:22:58.546744+00:00", "event": "processing", "vacancy_id": 107145857, "input_offset": 5}
+{"at": "2026-12-15T16:23:36.233034+00:00", "event": "answered", "vacancy_id": 107145857, "input_offset": 5, "seconds": 37.68627887501498, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T16:23:36.237432+00:00", "event": "processing", "vacancy_id": 107137357, "input_offset": 6}
+{"at": "2026-12-15T16:24:06.133066+00:00", "event": "answered", "vacancy_id": 107137357, "input_offset": 6, "seconds": 29.895624875003705, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T16:24:06.135778+00:00", "event": "processing", "vacancy_id": 107123335, "input_offset": 7}
+{"at": "2026-12-15T16:24:21.917534+00:00", "event": "answered", "vacancy_id": 107123335, "input_offset": 7, "seconds": 15.781747708999319, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:24:21.921159+00:00", "event": "processing", "vacancy_id": 107116399, "input_offset": 8}
+{"at": "2026-12-15T16:24:49.703640+00:00", "event": "answered", "vacancy_id": 107116399, "input_offset": 8, "seconds": 27.78247108400683, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:24:49.706168+00:00", "event": "processing", "vacancy_id": 107108101, "input_offset": 9}
+{"at": "2026-12-15T16:25:11.028533+00:00", "event": "answered", "vacancy_id": 107108101, "input_offset": 9, "seconds": 21.322359583020443, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:25:11.031062+00:00", "event": "processing", "vacancy_id": 107100563, "input_offset": 10}
+{"at": "2026-12-15T16:25:38.937795+00:00", "event": "answered", "vacancy_id": 107100563, "input_offset": 10, "seconds": 27.906722834013635, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:25:38.940016+00:00", "event": "processing", "vacancy_id": 107100513, "input_offset": 11}
+{"at": "2026-12-15T16:25:57.392401+00:00", "event": "answered", "vacancy_id": 107100513, "input_offset": 11, "seconds": 18.45237666700268, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:25:57.396038+00:00", "event": "processing", "vacancy_id": 107097555, "input_offset": 12}
+{"at": "2026-12-15T16:26:15.621348+00:00", "event": "answered", "vacancy_id": 107097555, "input_offset": 12, "seconds": 18.22530037499382, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:26:15.623603+00:00", "event": "processing", "vacancy_id": 106868540, "input_offset": 13}
+{"at": "2026-12-15T16:26:42.372257+00:00", "event": "answered", "vacancy_id": 106868540, "input_offset": 13, "seconds": 26.748645083978772, "grade": "senior", "work_format": "офис"}
+{"at": "2026-12-15T16:26:42.374400+00:00", "event": "processing", "vacancy_id": 106861036, "input_offset": 14}
+{"at": "2026-12-15T16:27:16.349356+00:00", "event": "answered", "vacancy_id": 106861036, "input_offset": 14, "seconds": 33.97494766599266, "grade": "middle", "work_format": "удалённо"}
+{"at": "2026-12-15T16:27:16.351660+00:00", "event": "processing", "vacancy_id": 106855281, "input_offset": 15}
+{"at": "2026-12-15T16:27:41.935288+00:00", "event": "answered", "vacancy_id": 106855281, "input_offset": 15, "seconds": 25.58361870900262, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:27:41.937633+00:00", "event": "processing", "vacancy_id": 106843115, "input_offset": 16}
+{"at": "2026-12-15T16:28:16.059759+00:00", "event": "answered", "vacancy_id": 106843115, "input_offset": 16, "seconds": 34.122117457998684, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T16:28:16.061937+00:00", "event": "processing", "vacancy_id": 106832145, "input_offset": 17}
+{"at": "2026-12-15T16:28:35.421682+00:00", "event": "answered", "vacancy_id": 106832145, "input_offset": 17, "seconds": 19.359734750003554, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:28:35.424145+00:00", "event": "processing", "vacancy_id": 106830009, "input_offset": 18}
+{"at": "2026-12-15T16:29:25.442239+00:00", "event": "answered", "vacancy_id": 106830009, "input_offset": 18, "seconds": 50.01808304199949, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:29:25.444372+00:00", "event": "processing", "vacancy_id": 106828035, "input_offset": 19}
+{"at": "2026-12-15T16:30:07.898952+00:00", "event": "answered", "vacancy_id": 106828035, "input_offset": 19, "seconds": 42.45456841701525, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:30:07.901460+00:00", "event": "processing", "vacancy_id": 106824350, "input_offset": 20}
+{"at": "2026-12-15T16:30:30.238361+00:00", "event": "answered", "vacancy_id": 106824350, "input_offset": 20, "seconds": 22.33689200002118, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:30:30.240720+00:00", "event": "processing", "vacancy_id": 106824149, "input_offset": 21}
+{"at": "2026-12-15T16:31:17.145225+00:00", "event": "answered", "vacancy_id": 106824149, "input_offset": 21, "seconds": 46.90449529199395, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T16:31:17.148195+00:00", "event": "processing", "vacancy_id": 106671713, "input_offset": 22}
+{"at": "2026-12-15T16:31:57.454506+00:00", "event": "answered", "vacancy_id": 106671713, "input_offset": 22, "seconds": 40.306301042000996, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T16:31:57.456946+00:00", "event": "processing", "vacancy_id": 106662739, "input_offset": 23}
+{"at": "2026-12-15T16:32:34.427905+00:00", "event": "answered", "vacancy_id": 106662739, "input_offset": 23, "seconds": 36.97094841700164, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T16:32:34.432459+00:00", "event": "processing", "vacancy_id": 106653125, "input_offset": 24}
+%3|1797353892.464|FAIL|rdkafka#consumer-1| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Failed to connect to broker at localhost:19092: Operation not permitted (after 1ms in state CONNECT)
+%3|1797353892.465|FAIL|rdkafka#producer-2| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Failed to connect to broker at localhost:19092: Operation not permitted (after 0ms in state CONNECT)
+%3|1797353893.468|FAIL|rdkafka#consumer-1| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Failed to connect to broker at localhost:19092: Operation not permitted (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+%3|1797353893.523|FAIL|rdkafka#producer-2| [thrd:127.0.0.1:19092/bootstrap]: 127.0.0.1:19092/bootstrap: Failed to connect to broker at localhost:19092: Operation not permitted (after 0ms in state CONNECT, 1 identical error(s) suppressed)
+{"at": "2026-12-15T17:05:49.203662+00:00", "event": "decision_started", "group": "hw7-decision-v1", "chunked": true}
+{"at": "2026-12-15T17:05:49.225378+00:00", "event": "processing", "vacancy_id": 106653125, "input_offset": 24}
+{"at": "2026-12-15T17:06:29.155660+00:00", "event": "answered", "vacancy_id": 106653125, "input_offset": 24, "seconds": 39.930266416980885, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:06:29.158052+00:00", "event": "processing", "vacancy_id": 106648720, "input_offset": 25}
+{"at": "2026-12-15T17:07:04.234288+00:00", "event": "answered", "vacancy_id": 106648720, "input_offset": 25, "seconds": 35.0762166659988, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:07:04.237045+00:00", "event": "processing", "vacancy_id": 106647836, "input_offset": 26}
+{"at": "2026-12-15T17:08:30.330888+00:00", "event": "answered", "vacancy_id": 106647836, "input_offset": 26, "seconds": 86.09383274998982, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:08:30.333402+00:00", "event": "processing", "vacancy_id": 106638022, "input_offset": 27}
+{"at": "2026-12-15T17:10:25.749561+00:00", "event": "answered", "vacancy_id": 106638022, "input_offset": 27, "seconds": 115.41614787501749, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:10:25.751663+00:00", "event": "processing", "vacancy_id": 106633548, "input_offset": 28}
+{"at": "2026-12-15T17:11:24.831164+00:00", "event": "decision_started", "group": "hw7-decision-v1", "chunked": true}
+{"at": "2026-12-15T17:11:25.040843+00:00", "event": "processing", "vacancy_id": 106633548, "input_offset": 28}
+{"at": "2026-12-15T17:13:13.292689+00:00", "event": "answered", "vacancy_id": 106633548, "input_offset": 28, "seconds": 108.25184245797573, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:13:13.295655+00:00", "event": "processing", "vacancy_id": 106619212, "input_offset": 29}
+{"at": "2026-12-15T17:13:43.957718+00:00", "event": "answered", "vacancy_id": 106619212, "input_offset": 29, "seconds": 30.66205195899238, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:13:43.960743+00:00", "event": "processing", "vacancy_id": 106577257, "input_offset": 30}
+{"at": "2026-12-15T17:14:08.241205+00:00", "event": "answered", "vacancy_id": 106577257, "input_offset": 30, "seconds": 24.28045508399373, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:14:08.243635+00:00", "event": "processing", "vacancy_id": 106575334, "input_offset": 31}
+{"at": "2026-12-15T17:14:30.905826+00:00", "event": "answered", "vacancy_id": 106575334, "input_offset": 31, "seconds": 22.662176500016358, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:14:30.909256+00:00", "event": "processing", "vacancy_id": 106570569, "input_offset": 32}
+{"at": "2026-12-15T17:15:05.174206+00:00", "event": "answered", "vacancy_id": 106570569, "input_offset": 32, "seconds": 34.26494162500603, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:15:05.175888+00:00", "event": "processing", "vacancy_id": 106559178, "input_offset": 33}
+{"at": "2026-12-15T17:16:22.416862+00:00", "event": "answered", "vacancy_id": 106559178, "input_offset": 33, "seconds": 77.24096245798864, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:16:22.419748+00:00", "event": "processing", "vacancy_id": 106549036, "input_offset": 34}
+{"at": "2026-12-15T17:17:33.408165+00:00", "event": "answered", "vacancy_id": 106549036, "input_offset": 34, "seconds": 70.98840770800598, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:17:33.410679+00:00", "event": "processing", "vacancy_id": 106548278, "input_offset": 35}
+{"at": "2026-12-15T17:19:05.318106+00:00", "event": "answered", "vacancy_id": 106548278, "input_offset": 35, "seconds": 91.90741591600818, "grade": "middle", "work_format": "удалённо"}
+{"at": "2026-12-15T17:19:05.320891+00:00", "event": "processing", "vacancy_id": 106535950, "input_offset": 36}
+{"at": "2026-12-15T17:20:56.750866+00:00", "event": "answered", "vacancy_id": 106535950, "input_offset": 36, "seconds": 111.42996479201247, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:20:56.753665+00:00", "event": "processing", "vacancy_id": 106412152, "input_offset": 37}
+{"at": "2026-12-15T17:21:59.289293+00:00", "event": "answered", "vacancy_id": 106412152, "input_offset": 37, "seconds": 62.53561941598309, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:21:59.291980+00:00", "event": "processing", "vacancy_id": 106402352, "input_offset": 38}
+{"at": "2026-12-15T17:23:28.402678+00:00", "event": "answered", "vacancy_id": 106402352, "input_offset": 38, "seconds": 89.11068662500475, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T17:23:28.405313+00:00", "event": "processing", "vacancy_id": 106379403, "input_offset": 39}
+{"at": "2026-12-15T17:26:43.931250+00:00", "event": "answered", "vacancy_id": 106379403, "input_offset": 39, "seconds": 195.52592766698217, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:26:43.934704+00:00", "event": "processing", "vacancy_id": 106376882, "input_offset": 40}
+{"at": "2026-12-15T17:28:30.047518+00:00", "event": "answered", "vacancy_id": 106376882, "input_offset": 40, "seconds": 106.11280708399136, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:28:30.050152+00:00", "event": "processing", "vacancy_id": 106138630, "input_offset": 41}
+{"at": "2026-12-15T17:30:02.567274+00:00", "event": "answered", "vacancy_id": 106138630, "input_offset": 41, "seconds": 92.51711416698527, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:30:02.569642+00:00", "event": "processing", "vacancy_id": 106134233, "input_offset": 42}
+{"at": "2026-12-15T17:31:13.598668+00:00", "event": "answered", "vacancy_id": 106134233, "input_offset": 42, "seconds": 71.0290153750102, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:31:13.600912+00:00", "event": "processing", "vacancy_id": 106133280, "input_offset": 43}
+{"at": "2026-12-15T17:32:43.026675+00:00", "event": "answered", "vacancy_id": 106133280, "input_offset": 43, "seconds": 89.42575283299084, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:32:43.029562+00:00", "event": "processing", "vacancy_id": 106129880, "input_offset": 44}
+{"at": "2026-12-15T17:33:25.736719+00:00", "event": "decision_started", "group": "hw7-decision-v1", "chunked": true}
+{"at": "2026-12-15T17:34:09.249029+00:00", "event": "processing", "vacancy_id": 106129880, "input_offset": 44}
+{"at": "2026-12-15T17:34:11.661914+00:00", "event": "answered", "vacancy_id": 106129880, "input_offset": 44, "seconds": 2.4128783339983784, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:11.664811+00:00", "event": "processing", "vacancy_id": 106123092, "input_offset": 45}
+{"at": "2026-12-15T17:34:15.420935+00:00", "event": "answered", "vacancy_id": 106123092, "input_offset": 45, "seconds": 3.7561164160142653, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:15.423568+00:00", "event": "processing", "vacancy_id": 106117988, "input_offset": 46}
+{"at": "2026-12-15T17:34:18.026847+00:00", "event": "answered", "vacancy_id": 106117988, "input_offset": 46, "seconds": 2.60326983401319, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:18.028969+00:00", "event": "processing", "vacancy_id": 106088180, "input_offset": 47}
+{"at": "2026-12-15T17:34:20.807388+00:00", "event": "answered", "vacancy_id": 106088180, "input_offset": 47, "seconds": 2.7784065830055624, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T17:34:20.809790+00:00", "event": "processing", "vacancy_id": 106086203, "input_offset": 48}
+{"at": "2026-12-15T17:34:22.314588+00:00", "event": "answered", "vacancy_id": 106086203, "input_offset": 48, "seconds": 1.5047867920075078, "grade": "middle", "work_format": "удалённо"}
+{"at": "2026-12-15T17:34:22.316988+00:00", "event": "processing", "vacancy_id": 105877498, "input_offset": 49}
+{"at": "2026-12-15T17:34:24.640902+00:00", "event": "answered", "vacancy_id": 105877498, "input_offset": 49, "seconds": 2.3238945829798467, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:24.643272+00:00", "event": "processing", "vacancy_id": 105865176, "input_offset": 50}
+{"at": "2026-12-15T17:34:29.530529+00:00", "event": "answered", "vacancy_id": 105865176, "input_offset": 50, "seconds": 4.887237125018146, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:29.533120+00:00", "event": "processing", "vacancy_id": 105681557, "input_offset": 51}
+{"at": "2026-12-15T17:34:33.042029+00:00", "event": "answered", "vacancy_id": 105681557, "input_offset": 51, "seconds": 3.508905374997994, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:33.044447+00:00", "event": "processing", "vacancy_id": 105678472, "input_offset": 52}
+{"at": "2026-12-15T17:34:35.034319+00:00", "event": "answered", "vacancy_id": 105678472, "input_offset": 52, "seconds": 1.9898580420122016, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:35.036627+00:00", "event": "processing", "vacancy_id": 105404396, "input_offset": 53}
+{"at": "2026-12-15T17:34:38.036204+00:00", "event": "answered", "vacancy_id": 105404396, "input_offset": 53, "seconds": 2.9995684580062516, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:38.038384+00:00", "event": "processing", "vacancy_id": 105133634, "input_offset": 54}
+{"at": "2026-12-15T17:34:40.867129+00:00", "event": "answered", "vacancy_id": 105133634, "input_offset": 54, "seconds": 2.828732708992902, "grade": "senior", "work_format": "офис"}
+{"at": "2026-12-15T17:34:40.869618+00:00", "event": "processing", "vacancy_id": 104973471, "input_offset": 55}
+{"at": "2026-12-15T17:34:43.668927+00:00", "event": "answered", "vacancy_id": 104973471, "input_offset": 55, "seconds": 2.799299291014904, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:43.671040+00:00", "event": "processing", "vacancy_id": 104636062, "input_offset": 56}
+{"at": "2026-12-15T17:34:45.873096+00:00", "event": "answered", "vacancy_id": 104636062, "input_offset": 56, "seconds": 2.202044083009241, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:45.875412+00:00", "event": "processing", "vacancy_id": 104381719, "input_offset": 57}
+{"at": "2026-12-15T17:34:50.174388+00:00", "event": "answered", "vacancy_id": 104381719, "input_offset": 57, "seconds": 4.298964125016937, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:50.176588+00:00", "event": "processing", "vacancy_id": 104209024, "input_offset": 58}
+{"at": "2026-12-15T17:34:52.486440+00:00", "event": "answered", "vacancy_id": 104209024, "input_offset": 58, "seconds": 2.3098410419770516, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:52.488732+00:00", "event": "processing", "vacancy_id": 103989947, "input_offset": 59}
+{"at": "2026-12-15T17:34:54.468315+00:00", "event": "answered", "vacancy_id": 103989947, "input_offset": 59, "seconds": 1.9795721659902483, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:54.470543+00:00", "event": "processing", "vacancy_id": 103988388, "input_offset": 60}
+{"at": "2026-12-15T17:34:56.757980+00:00", "event": "answered", "vacancy_id": 103988388, "input_offset": 60, "seconds": 2.2874262910045218, "grade": "lead", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:56.760178+00:00", "event": "processing", "vacancy_id": 103058156, "input_offset": 61}
+{"at": "2026-12-15T17:34:59.215064+00:00", "event": "answered", "vacancy_id": 103058156, "input_offset": 61, "seconds": 2.4548749160021544, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:34:59.217821+00:00", "event": "processing", "vacancy_id": 102653602, "input_offset": 62}
+{"at": "2026-12-15T17:35:00.279349+00:00", "event": "answered", "vacancy_id": 102653602, "input_offset": 62, "seconds": 1.0615151669771876, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T17:35:00.281767+00:00", "event": "processing", "vacancy_id": 100592070, "input_offset": 63}
+{"at": "2026-12-15T17:35:03.335914+00:00", "event": "answered", "vacancy_id": 100592070, "input_offset": 63, "seconds": 3.0541384590032976, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T17:35:03.338399+00:00", "event": "processing", "vacancy_id": 100585662, "input_offset": 64}
+{"at": "2026-12-15T17:35:05.240722+00:00", "event": "answered", "vacancy_id": 100585662, "input_offset": 64, "seconds": 1.902313333004713, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:05.243021+00:00", "event": "processing", "vacancy_id": 96610425, "input_offset": 65}
+{"at": "2026-12-15T17:35:10.232119+00:00", "event": "answered", "vacancy_id": 96610425, "input_offset": 65, "seconds": 4.989086749992566, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:10.234734+00:00", "event": "processing", "vacancy_id": 94684700, "input_offset": 66}
+{"at": "2026-12-15T17:35:12.114210+00:00", "event": "answered", "vacancy_id": 94684700, "input_offset": 66, "seconds": 1.8794655000092462, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:12.116377+00:00", "event": "processing", "vacancy_id": 93233715, "input_offset": 67}
+{"at": "2026-12-15T17:35:15.100959+00:00", "event": "answered", "vacancy_id": 93233715, "input_offset": 67, "seconds": 2.984572665998712, "grade": "middle", "work_format": "офис"}
+{"at": "2026-12-15T17:35:15.103103+00:00", "event": "processing", "vacancy_id": 92202389, "input_offset": 68}
+{"at": "2026-12-15T17:35:16.889033+00:00", "event": "answered", "vacancy_id": 92202389, "input_offset": 68, "seconds": 1.785917083005188, "grade": "senior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:16.891510+00:00", "event": "processing", "vacancy_id": 107268519, "input_offset": 69}
+{"at": "2026-12-15T17:35:18.652329+00:00", "event": "answered", "vacancy_id": 107268519, "input_offset": 69, "seconds": 1.7608064160158392, "grade": "junior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:18.654554+00:00", "event": "processing", "vacancy_id": 107267167, "input_offset": 70}
+{"at": "2026-12-15T17:35:20.431263+00:00", "event": "answered", "vacancy_id": 107267167, "input_offset": 70, "seconds": 1.7766969170188531, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:20.434021+00:00", "event": "processing", "vacancy_id": 107263691, "input_offset": 71}
+{"at": "2026-12-15T17:35:23.161308+00:00", "event": "answered", "vacancy_id": 107263691, "input_offset": 71, "seconds": 2.7272784170054365, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:23.163363+00:00", "event": "processing", "vacancy_id": 107259790, "input_offset": 72}
+{"at": "2026-12-15T17:35:25.038232+00:00", "event": "answered", "vacancy_id": 107259790, "input_offset": 72, "seconds": 1.8748551250027958, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:25.040553+00:00", "event": "processing", "vacancy_id": 107257345, "input_offset": 73}
+{"at": "2026-12-15T17:35:26.411465+00:00", "event": "answered", "vacancy_id": 107257345, "input_offset": 73, "seconds": 1.3708976249909028, "grade": "junior", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:26.414041+00:00", "event": "processing", "vacancy_id": 107257297, "input_offset": 74}
+{"at": "2026-12-15T17:35:29.568787+00:00", "event": "answered", "vacancy_id": 107257297, "input_offset": 74, "seconds": 3.1547372080094647, "grade": "middle", "work_format": "гибрид"}
+{"at": "2026-12-15T17:35:29.571291+00:00", "event": "processing", "vacancy_id": 107256703, "input_offset": 75}

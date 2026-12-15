@@ -1,0 +1,5 @@
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted
+{"at": "2026-12-15T16:03:59.742255+00:00", "event": "selection", "source_table": "lab.silver", "source_rows": 3894, "snapshot_id": 2743795492180397777, "selected": 150, "unique_descriptions": 150, "unique_ids": 150, "order": "published_at DESC, numeric vacancy_id DESC; exact description first; LIMIT 150", "selection_sha256": "40ec1f4713463fdda3d7c4ae425aa21e9e8a98546f8bdcb0c8eb3f51be7f6f15"}

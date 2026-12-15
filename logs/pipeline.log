@@ -1,0 +1,233 @@
+{"at": "2026-12-15T16:21:04.513116+00:00", "event": "progress", "written": 0, "remaining": 150}
+{"at": "2026-12-15T16:21:18.250227+00:00", "event": "progress", "written": 0, "remaining": 150}
+{"at": "2026-12-15T16:21:32.205433+00:00", "event": "progress", "written": 0, "remaining": 150}
+{"at": "2026-12-15T16:21:45.321313+00:00", "event": "progress", "written": 2, "remaining": 148}
+{"at": "2026-12-15T16:21:58.349056+00:00", "event": "progress", "written": 2, "remaining": 148}
+{"at": "2026-12-15T16:22:12.114682+00:00", "event": "progress", "written": 3, "remaining": 147}
+{"at": "2026-12-15T16:22:25.888175+00:00", "event": "progress", "written": 3, "remaining": 147}
+{"at": "2026-12-15T16:22:38.638954+00:00", "event": "progress", "written": 4, "remaining": 146}
+{"at": "2026-12-15T16:22:52.530790+00:00", "event": "progress", "written": 4, "remaining": 146}
+{"at": "2026-12-15T16:23:07.040834+00:00", "event": "progress", "written": 4, "remaining": 146}
+{"at": "2026-12-15T16:23:20.678163+00:00", "event": "progress", "written": 5, "remaining": 145}
+{"at": "2026-12-15T16:23:33.752971+00:00", "event": "progress", "written": 5, "remaining": 145}
+{"at": "2026-12-15T16:23:47.456616+00:00", "event": "progress", "written": 6, "remaining": 144}
+{"at": "2026-12-15T16:24:00.263077+00:00", "event": "progress", "written": 6, "remaining": 144}
+{"at": "2026-12-15T16:24:13.827644+00:00", "event": "progress", "written": 6, "remaining": 144}
+{"at": "2026-12-15T16:24:27.229226+00:00", "event": "progress", "written": 8, "remaining": 142}
+{"at": "2026-12-15T16:24:39.812275+00:00", "event": "progress", "written": 8, "remaining": 142}
+{"at": "2026-12-15T16:24:53.617440+00:00", "event": "progress", "written": 8, "remaining": 142}
+{"at": "2026-12-15T16:25:08.015202+00:00", "event": "progress", "written": 9, "remaining": 141}
+{"at": "2026-12-15T16:25:21.882648+00:00", "event": "progress", "written": 10, "remaining": 140}
+{"at": "2026-12-15T16:25:35.481697+00:00", "event": "progress", "written": 10, "remaining": 140}
+{"at": "2026-12-15T16:25:48.279474+00:00", "event": "progress", "written": 11, "remaining": 139}
+{"at": "2026-12-15T16:26:02.101253+00:00", "event": "progress", "written": 12, "remaining": 138}
+{"at": "2026-12-15T16:26:15.452797+00:00", "event": "progress", "written": 12, "remaining": 138}
+{"at": "2026-12-15T16:26:29.307137+00:00", "event": "progress", "written": 13, "remaining": 137}
+{"at": "2026-12-15T16:26:42.751939+00:00", "event": "progress", "written": 13, "remaining": 137}
+{"at": "2026-12-15T16:26:56.749586+00:00", "event": "progress", "written": 14, "remaining": 136}
+{"at": "2026-12-15T16:27:11.372910+00:00", "event": "progress", "written": 14, "remaining": 136}
+{"at": "2026-12-15T16:27:25.228352+00:00", "event": "progress", "written": 15, "remaining": 135}
+{"at": "2026-12-15T16:27:38.605033+00:00", "event": "progress", "written": 15, "remaining": 135}
+{"at": "2026-12-15T16:27:52.301393+00:00", "event": "progress", "written": 16, "remaining": 134}
+{"at": "2026-12-15T16:28:05.917664+00:00", "event": "progress", "written": 16, "remaining": 134}
+{"at": "2026-12-15T16:28:19.436353+00:00", "event": "progress", "written": 16, "remaining": 134}
+{"at": "2026-12-15T16:28:33.845941+00:00", "event": "progress", "written": 17, "remaining": 133}
+{"at": "2026-12-15T16:28:47.716444+00:00", "event": "progress", "written": 18, "remaining": 132}
+{"at": "2026-12-15T16:29:02.049145+00:00", "event": "progress", "written": 18, "remaining": 132}
+{"at": "2026-12-15T16:29:16.139045+00:00", "event": "progress", "written": 18, "remaining": 132}
+{"at": "2026-12-15T16:29:29.588312+00:00", "event": "progress", "written": 18, "remaining": 132}
+{"at": "2026-12-15T16:29:44.444844+00:00", "event": "progress", "written": 19, "remaining": 131}
+{"at": "2026-12-15T16:29:58.181560+00:00", "event": "progress", "written": 19, "remaining": 131}
+{"at": "2026-12-15T16:30:12.088136+00:00", "event": "progress", "written": 19, "remaining": 131}
+{"at": "2026-12-15T16:30:25.508767+00:00", "event": "progress", "written": 20, "remaining": 130}
+{"at": "2026-12-15T16:30:39.344040+00:00", "event": "progress", "written": 21, "remaining": 129}
+{"at": "2026-12-15T16:30:53.293797+00:00", "event": "progress", "written": 21, "remaining": 129}
+{"at": "2026-12-15T16:31:08.210390+00:00", "event": "progress", "written": 21, "remaining": 129}
+{"at": "2026-12-15T16:31:22.035528+00:00", "event": "progress", "written": 22, "remaining": 128}
+{"at": "2026-12-15T16:31:35.497129+00:00", "event": "progress", "written": 22, "remaining": 128}
+{"at": "2026-12-15T16:31:49.150356+00:00", "event": "progress", "written": 22, "remaining": 128}
+{"at": "2026-12-15T16:32:03.270574+00:00", "event": "progress", "written": 22, "remaining": 128}
+{"at": "2026-12-15T16:32:17.020953+00:00", "event": "progress", "written": 23, "remaining": 127}
+{"at": "2026-12-15T16:32:31.493883+00:00", "event": "progress", "written": 23, "remaining": 127}
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 54, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 40, in main
+    stage=str(len(metrics));lag=group_snapshot(stage)
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 9, in group_snapshot
+    r=cli('kafka-consumer-groups.sh','--describe','--group',GROUP)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 7, in cli
+    return subprocess.run(['docker','exec',container,'/opt/kafka/bin/'+tool,'--bootstrap-server','localhost:9092',*args],capture_output=True,text=True,timeout=30)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['docker', 'exec', 'hw7-streaming-kafka-1', '/opt/kafka/bin/kafka-consumer-groups.sh', '--bootstrap-server', 'localhost:9092', '--describe', '--group', 'hw7-decision-v1']' timed out after 30 seconds
+{"at": "2026-12-15T16:58:16.109368+00:00", "event": "progress", "written": 24, "remaining": 126}
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 59, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 49, in main
+    if sink.poll() is not None:raise RuntimeError('Sink stopped early')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Sink stopped early
+{"at": "2026-12-15T17:05:55.915409+00:00", "event": "progress", "written": 24, "remaining": 126}
+{"at": "2026-12-15T17:06:11.144176+00:00", "event": "progress", "written": 24, "remaining": 126}
+{"at": "2026-12-15T17:06:25.704851+00:00", "event": "progress", "written": 24, "remaining": 126}
+{"at": "2026-12-15T17:06:39.288942+00:00", "event": "progress", "written": 25, "remaining": 125}
+{"at": "2026-12-15T17:06:54.619062+00:00", "event": "progress", "written": 25, "remaining": 125}
+{"at": "2026-12-15T17:07:09.911444+00:00", "event": "progress", "written": 25, "remaining": 125}
+{"at": "2026-12-15T17:07:24.025573+00:00", "event": "progress", "written": 26, "remaining": 124}
+{"at": "2026-12-15T17:07:40.030205+00:00", "event": "progress", "written": 26, "remaining": 124}
+{"at": "2026-12-15T17:07:54.762574+00:00", "event": "progress", "written": 26, "remaining": 124}
+{"at": "2026-12-15T17:08:10.532266+00:00", "event": "progress", "written": 26, "remaining": 124}
+{"at": "2026-12-15T17:08:25.429539+00:00", "event": "progress", "written": 26, "remaining": 124}
+{"at": "2026-12-15T17:08:42.277442+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:08:59.575348+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:09:15.478466+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:09:32.626773+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:09:49.201879+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:10:06.798839+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:10:26.545931+00:00", "event": "progress", "written": 27, "remaining": 123}
+{"at": "2026-12-15T17:10:47.928319+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:11:07.287953+00:00", "event": "progress", "written": 28, "remaining": 122}
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 59, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 45, in main
+    stage=str(len(metrics));lag=group_snapshot(stage)
+                                ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 10, in group_snapshot
+    r=cli('kafka-consumer-groups.sh','--describe','--group',GROUP);text=r.stdout+r.stderr
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 7, in cli
+    return subprocess.run(['docker','exec',container,'/opt/kafka/bin/'+tool,'--bootstrap-server','localhost:9092',*args],capture_output=True,text=True,timeout=60)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+{"at": "2026-12-15T17:11:32.874586+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:11:49.939360+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:12:05.043990+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:12:17.353799+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:12:29.021588+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:12:40.924192+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:12:52.683195+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:13:04.307910+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:13:16.032581+00:00", "event": "progress", "written": 28, "remaining": 122}
+{"at": "2026-12-15T17:13:27.876803+00:00", "event": "progress", "written": 29, "remaining": 121}
+{"at": "2026-12-15T17:13:42.250750+00:00", "event": "progress", "written": 29, "remaining": 121}
+{"at": "2026-12-15T17:13:54.036096+00:00", "event": "progress", "written": 30, "remaining": 120}
+{"at": "2026-12-15T17:14:05.802011+00:00", "event": "progress", "written": 30, "remaining": 120}
+{"at": "2026-12-15T17:14:17.532987+00:00", "event": "progress", "written": 31, "remaining": 119}
+{"at": "2026-12-15T17:14:29.330589+00:00", "event": "progress", "written": 31, "remaining": 119}
+{"at": "2026-12-15T17:14:42.079364+00:00", "event": "progress", "written": 32, "remaining": 118}
+{"at": "2026-12-15T17:14:54.073671+00:00", "event": "progress", "written": 32, "remaining": 118}
+{"at": "2026-12-15T17:15:06.217438+00:00", "event": "progress", "written": 32, "remaining": 118}
+{"at": "2026-12-15T17:15:23.272869+00:00", "event": "progress", "written": 33, "remaining": 117}
+{"at": "2026-12-15T17:15:51.937065+00:00", "event": "progress", "written": 33, "remaining": 117}
+{"at": "2026-12-15T17:16:13.974985+00:00", "event": "progress", "written": 33, "remaining": 117}
+{"at": "2026-12-15T17:16:36.955250+00:00", "event": "progress", "written": 34, "remaining": 116}
+{"at": "2026-12-15T17:16:57.915966+00:00", "event": "progress", "written": 34, "remaining": 116}
+{"at": "2026-12-15T17:17:17.532275+00:00", "event": "progress", "written": 34, "remaining": 116}
+{"at": "2026-12-15T17:17:41.327758+00:00", "event": "progress", "written": 34, "remaining": 116}
+{"at": "2026-12-15T17:18:05.354397+00:00", "event": "progress", "written": 35, "remaining": 115}
+{"at": "2026-12-15T17:18:28.952034+00:00", "event": "progress", "written": 35, "remaining": 115}
+{"at": "2026-12-15T17:18:52.482854+00:00", "event": "progress", "written": 35, "remaining": 115}
+{"at": "2026-12-15T17:19:17.950104+00:00", "event": "progress", "written": 35, "remaining": 115}
+{"at": "2026-12-15T17:19:41.835067+00:00", "event": "progress", "written": 36, "remaining": 114}
+{"at": "2026-12-15T17:20:05.056862+00:00", "event": "progress", "written": 36, "remaining": 114}
+{"at": "2026-12-15T17:20:32.972781+00:00", "event": "progress", "written": 36, "remaining": 114}
+{"at": "2026-12-15T17:20:53.357335+00:00", "event": "progress", "written": 36, "remaining": 114}
+{"at": "2026-12-15T17:21:16.462787+00:00", "event": "progress", "written": 37, "remaining": 113}
+{"at": "2026-12-15T17:21:38.001091+00:00", "event": "progress", "written": 37, "remaining": 113}
+{"at": "2026-12-15T17:21:56.651788+00:00", "event": "progress", "written": 37, "remaining": 113}
+{"at": "2026-12-15T17:22:17.467171+00:00", "event": "progress", "written": 38, "remaining": 112}
+{"at": "2026-12-15T17:22:41.410092+00:00", "event": "progress", "written": 38, "remaining": 112}
+{"at": "2026-12-15T17:23:06.807860+00:00", "event": "progress", "written": 38, "remaining": 112}
+{"at": "2026-12-15T17:23:28.908217+00:00", "event": "progress", "written": 38, "remaining": 112}
+{"at": "2026-12-15T17:23:52.880450+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:24:16.101421+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:24:39.420966+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:25:02.921833+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:25:21.550283+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:25:41.705740+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:26:05.861974+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:26:25.683541+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:26:52.715271+00:00", "event": "progress", "written": 39, "remaining": 111}
+{"at": "2026-12-15T17:27:13.816751+00:00", "event": "progress", "written": 40, "remaining": 110}
+{"at": "2026-12-15T17:27:36.728380+00:00", "event": "progress", "written": 40, "remaining": 110}
+{"at": "2026-12-15T17:28:01.049535+00:00", "event": "progress", "written": 40, "remaining": 110}
+{"at": "2026-12-15T17:28:24.422910+00:00", "event": "progress", "written": 40, "remaining": 110}
+{"at": "2026-12-15T17:28:48.031798+00:00", "event": "progress", "written": 40, "remaining": 110}
+{"at": "2026-12-15T17:29:12.767786+00:00", "event": "progress", "written": 41, "remaining": 109}
+{"at": "2026-12-15T17:29:36.699729+00:00", "event": "progress", "written": 41, "remaining": 109}
+{"at": "2026-12-15T17:30:01.300175+00:00", "event": "progress", "written": 41, "remaining": 109}
+{"at": "2026-12-15T17:30:26.805989+00:00", "event": "progress", "written": 42, "remaining": 108}
+{"at": "2026-12-15T17:30:51.694733+00:00", "event": "progress", "written": 42, "remaining": 108}
+{"at": "2026-12-15T17:31:16.432530+00:00", "event": "progress", "written": 42, "remaining": 108}
+{"at": "2026-12-15T17:31:42.544432+00:00", "event": "progress", "written": 43, "remaining": 107}
+{"at": "2026-12-15T17:32:07.541085+00:00", "event": "progress", "written": 43, "remaining": 107}
+{"at": "2026-12-15T17:32:32.062900+00:00", "event": "progress", "written": 43, "remaining": 107}
+{"at": "2026-12-15T17:32:58.646996+00:00", "event": "progress", "written": 43, "remaining": 107}
+{"at": "2026-12-15T17:33:23.872848+00:00", "event": "progress", "written": 44, "remaining": 106}
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 59, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/run_pipeline.py", line 52, in main
+    time.sleep(.2)
+KeyboardInterrupt
+{"at": "2026-12-15T17:33:42.722379+00:00", "event": "progress", "written": 44, "remaining": 106}
+{"at": "2026-12-15T17:34:04.531905+00:00", "event": "progress", "written": 44, "remaining": 106}
+{"at": "2026-12-15T17:34:31.519969+00:00", "event": "progress", "written": 44, "remaining": 106}
+{"at": "2026-12-15T17:34:48.173251+00:00", "event": "progress", "written": 50, "remaining": 100}
+{"at": "2026-12-15T17:35:01.769699+00:00", "event": "progress", "written": 61, "remaining": 89}
+{"at": "2026-12-15T17:35:15.248734+00:00", "event": "progress", "written": 66, "remaining": 84}
+{"at": "2026-12-15T17:35:28.976821+00:00", "event": "progress", "written": 72, "remaining": 78}
+{"at": "2026-12-15T17:35:35.362367+00:00", "event": "stopped", "answered": 75, "written": 74}
+{"at": "2026-12-15T17:35:41.951361+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:35:55.077176+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:36:08.253696+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:36:21.125446+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:36:34.224368+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:36:47.255385+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:37:00.602867+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:37:13.719441+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:48:39.917490+00:00", "event": "restarted", "pause": 787.4527769088745}
+{"at": "2026-12-15T17:48:42.938349+00:00", "event": "progress", "written": 75, "remaining": 75}
+{"at": "2026-12-15T17:48:56.381155+00:00", "event": "progress", "written": 81, "remaining": 69}
+{"at": "2026-12-15T17:49:10.329114+00:00", "event": "progress", "written": 86, "remaining": 64}
+{"at": "2026-12-15T17:49:23.613564+00:00", "event": "progress", "written": 96, "remaining": 54}
+{"at": "2026-12-15T17:49:36.572740+00:00", "event": "progress", "written": 99, "remaining": 51}
+{"at": "2026-12-15T17:49:50.088596+00:00", "event": "progress", "written": 106, "remaining": 44}
+{"at": "2026-12-15T17:50:03.241284+00:00", "event": "progress", "written": 111, "remaining": 39}
+{"at": "2026-12-15T17:50:16.593201+00:00", "event": "progress", "written": 115, "remaining": 35}
+{"at": "2026-12-15T17:50:29.869165+00:00", "event": "progress", "written": 120, "remaining": 30}
+{"at": "2026-12-15T17:50:43.533007+00:00", "event": "progress", "written": 123, "remaining": 27}
+{"at": "2026-12-15T17:50:57.039803+00:00", "event": "progress", "written": 128, "remaining": 22}
+{"at": "2026-12-15T17:51:10.524086+00:00", "event": "progress", "written": 134, "remaining": 16}
+{"at": "2026-12-15T17:51:23.897904+00:00", "event": "progress", "written": 139, "remaining": 11}
+{"at": "2026-12-15T17:51:37.685306+00:00", "event": "progress", "written": 144, "remaining": 6}

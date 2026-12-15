@@ -1,0 +1,185 @@
+{"at": "2026-12-15T16:21:03.888501+00:00", "event": "sink_started", "already_written": 0}
+{"at": "2026-12-15T16:21:32.160911+00:00", "event": "persisted", "vacancy_id": 107275588, "total": 1, "answer_offset": 0, "snapshot": 2513144227715664863}
+{"at": "2026-12-15T16:21:41.792217+00:00", "event": "persisted", "vacancy_id": 107158361, "total": 2, "answer_offset": 2, "snapshot": 8593046300573654288}
+{"at": "2026-12-15T16:22:02.348127+00:00", "event": "persisted", "vacancy_id": 107157520, "total": 3, "answer_offset": 4, "snapshot": 6673794201899621413}
+{"at": "2026-12-15T16:22:29.790067+00:00", "event": "persisted", "vacancy_id": 107156802, "total": 4, "answer_offset": 6, "snapshot": 3245916175600620216}
+{"at": "2026-12-15T16:23:03.101761+00:00", "event": "persisted", "vacancy_id": 107154503, "total": 5, "answer_offset": 8, "snapshot": 416177195239171429}
+{"at": "2026-12-15T16:23:36.727853+00:00", "event": "persisted", "vacancy_id": 107145857, "total": 6, "answer_offset": 10, "snapshot": 6264335308389081268}
+{"at": "2026-12-15T16:24:10.513682+00:00", "event": "persisted", "vacancy_id": 107137357, "total": 7, "answer_offset": 12, "snapshot": 2189370244392643133}
+{"at": "2026-12-15T16:24:22.259643+00:00", "event": "persisted", "vacancy_id": 107123335, "total": 8, "answer_offset": 14, "snapshot": 6302552405167259237}
+{"at": "2026-12-15T16:24:54.229024+00:00", "event": "persisted", "vacancy_id": 107116399, "total": 9, "answer_offset": 16, "snapshot": 8419083633546383937}
+{"at": "2026-12-15T16:25:11.343896+00:00", "event": "persisted", "vacancy_id": 107108101, "total": 10, "answer_offset": 18, "snapshot": 6901295511025464336}
+{"at": "2026-12-15T16:25:43.508099+00:00", "event": "persisted", "vacancy_id": 107100563, "total": 11, "answer_offset": 20, "snapshot": 2985594891776769589}
+{"at": "2026-12-15T16:25:57.749123+00:00", "event": "persisted", "vacancy_id": 107100513, "total": 12, "answer_offset": 22, "snapshot": 2261430137607647517}
+{"at": "2026-12-15T16:26:16.132257+00:00", "event": "persisted", "vacancy_id": 107097555, "total": 13, "answer_offset": 24, "snapshot": 6752253591327388528}
+{"at": "2026-12-15T16:26:46.854871+00:00", "event": "persisted", "vacancy_id": 106868540, "total": 14, "answer_offset": 26, "snapshot": 4462189267503843433}
+{"at": "2026-12-15T16:27:16.870741+00:00", "event": "persisted", "vacancy_id": 106861036, "total": 15, "answer_offset": 28, "snapshot": 4621584146278299080}
+{"at": "2026-12-15T16:27:46.410118+00:00", "event": "persisted", "vacancy_id": 106855281, "total": 16, "answer_offset": 30, "snapshot": 8215557886958761500}
+{"at": "2026-12-15T16:28:16.561303+00:00", "event": "persisted", "vacancy_id": 106843115, "total": 17, "answer_offset": 32, "snapshot": 2565302079901823982}
+{"at": "2026-12-15T16:28:35.893235+00:00", "event": "persisted", "vacancy_id": 106832145, "total": 18, "answer_offset": 34, "snapshot": 2806247540867991969}
+{"at": "2026-12-15T16:29:29.886792+00:00", "event": "persisted", "vacancy_id": 106830009, "total": 19, "answer_offset": 36, "snapshot": 6903241954112730189}
+{"at": "2026-12-15T16:30:09.220991+00:00", "event": "persisted", "vacancy_id": 106828035, "total": 20, "answer_offset": 38, "snapshot": 706500834795194150}
+{"at": "2026-12-15T16:30:34.739229+00:00", "event": "persisted", "vacancy_id": 106824350, "total": 21, "answer_offset": 40, "snapshot": 9184405339515873517}
+{"at": "2026-12-15T16:31:17.704584+00:00", "event": "persisted", "vacancy_id": 106824149, "total": 22, "answer_offset": 42, "snapshot": 3642078764961062638}
+{"at": "2026-12-15T16:32:01.959915+00:00", "event": "persisted", "vacancy_id": 106671713, "total": 23, "answer_offset": 44, "snapshot": 5264269606987467281}
+{"at": "2026-12-15T16:32:34.834520+00:00", "event": "persisted", "vacancy_id": 106662739, "total": 24, "answer_offset": 46, "snapshot": 4109040714705358556}
+Traceback (most recent call last):
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/sink.py", line 26, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/outputs/streaming-lab/src/sink.py", line 9, in main
+    cat=catalog();table=cat.create_table_if_not_exists(TABLE,schema=ARROW)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/catalog/__init__.py", line 437, in create_table_if_not_exists
+    return self.create_table(identifier, schema, location, partition_spec, sort_order, properties)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/catalog/sql.py", line 221, in create_table
+    self._write_metadata(metadata, io, metadata_location)
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/catalog/__init__.py", line 1005, in _write_metadata
+    ToOutputFile.table_metadata(metadata, io.new_output(metadata_path))
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/serializers.py", line 130, in table_metadata
+    with output_file.create(overwrite=overwrite) as output_stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/io/pyarrow.py", line 366, in create
+    if not overwrite and self.exists() is True:
+                         ^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/io/pyarrow.py", line 312, in exists
+    self._file_info()  # raises FileNotFoundError if it does not exist
+    ^^^^^^^^^^^^^^^^^
+  File "/Users/macbook/Documents/Codex/2026-11-27/yarn-preemption-yarn-mesos-kubernetes-production/work/streaming-venv/lib/python3.12/site-packages/pyiceberg/io/pyarrow.py", line 294, in _file_info
+    file_info = self._filesystem.get_file_info(self._path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/_fs.pyx", line 588, in pyarrow._fs.FileSystem.get_file_info
+  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+OSError: When getting information for key 'warehouse/lab/streaming_answers/metadata/00000-b35f912c-d118-4c23-bb7c-3f3c508f7f13.metadata.json' in bucket 'iceberg-homework': AWS Error NETWORK_CONNECTION during HeadObject operation: curlCode: 7, Couldn't connect to server
+{"at": "2026-12-15T17:05:55.028319+00:00", "event": "sink_started", "already_written": 24}
+{"at": "2026-12-15T17:06:33.867195+00:00", "event": "persisted", "vacancy_id": 106653125, "total": 25, "answer_offset": 48, "snapshot": 1156891301828837694}
+{"at": "2026-12-15T17:07:04.869226+00:00", "event": "persisted", "vacancy_id": 106648720, "total": 26, "answer_offset": 50, "snapshot": 177781397389459606}
+{"at": "2026-12-15T17:08:35.387754+00:00", "event": "persisted", "vacancy_id": 106647836, "total": 27, "answer_offset": 52, "snapshot": 9163909607790730824}
+{"at": "2026-12-15T17:10:31.235374+00:00", "event": "persisted", "vacancy_id": 106638022, "total": 28, "answer_offset": 54, "snapshot": 5666307778070997651}
+{"at": "2026-12-15T17:11:26.126220+00:00", "event": "sink_started", "already_written": 28}
+{"at": "2026-12-15T17:13:17.605155+00:00", "event": "persisted", "vacancy_id": 106633548, "total": 29, "answer_offset": 56, "snapshot": 4735282706824079110}
+{"at": "2026-12-15T17:13:44.152994+00:00", "event": "persisted", "vacancy_id": 106619212, "total": 30, "answer_offset": 58, "snapshot": 4555713585572638853}
+{"at": "2026-12-15T17:14:12.620554+00:00", "event": "persisted", "vacancy_id": 106577257, "total": 31, "answer_offset": 60, "snapshot": 6138717041337390841}
+{"at": "2026-12-15T17:14:31.198304+00:00", "event": "persisted", "vacancy_id": 106575334, "total": 32, "answer_offset": 62, "snapshot": 6210887193384529593}
+{"at": "2026-12-15T17:15:10.030161+00:00", "event": "persisted", "vacancy_id": 106570569, "total": 33, "answer_offset": 64, "snapshot": 3338567611925756558}
+{"at": "2026-12-15T17:16:23.806783+00:00", "event": "persisted", "vacancy_id": 106559178, "total": 34, "answer_offset": 66, "snapshot": 239253719684669953}
+{"at": "2026-12-15T17:17:40.126320+00:00", "event": "persisted", "vacancy_id": 106549036, "total": 35, "answer_offset": 68, "snapshot": 8218640430674933570}
+{"at": "2026-12-15T17:19:09.061826+00:00", "event": "persisted", "vacancy_id": 106548278, "total": 36, "answer_offset": 70, "snapshot": 7309912543192826940}
+{"at": "2026-12-15T17:21:03.303365+00:00", "event": "persisted", "vacancy_id": 106535950, "total": 37, "answer_offset": 72, "snapshot": 8247501438196056081}
+{"at": "2026-12-15T17:22:05.885834+00:00", "event": "persisted", "vacancy_id": 106412152, "total": 38, "answer_offset": 74, "snapshot": 7099360734624016456}
+{"at": "2026-12-15T17:23:34.560991+00:00", "event": "persisted", "vacancy_id": 106402352, "total": 39, "answer_offset": 76, "snapshot": 197460549984192110}
+{"at": "2026-12-15T17:26:53.943765+00:00", "event": "persisted", "vacancy_id": 106379403, "total": 40, "answer_offset": 78, "snapshot": 2247398718390734834}
+{"at": "2026-12-15T17:28:36.194337+00:00", "event": "persisted", "vacancy_id": 106376882, "total": 41, "answer_offset": 80, "snapshot": 8837503491527510491}
+{"at": "2026-12-15T17:30:04.452690+00:00", "event": "persisted", "vacancy_id": 106138630, "total": 42, "answer_offset": 82, "snapshot": 2368433004382282426}
+{"at": "2026-12-15T17:31:22.107564+00:00", "event": "persisted", "vacancy_id": 106134233, "total": 43, "answer_offset": 84, "snapshot": 3306918281156399024}
+{"at": "2026-12-15T17:32:50.414732+00:00", "event": "persisted", "vacancy_id": 106133280, "total": 44, "answer_offset": 86, "snapshot": 290536429701216865}
+{"at": "2026-12-15T17:33:32.051354+00:00", "event": "sink_started", "already_written": 44}
+{"at": "2026-12-15T17:34:18.608553+00:00", "event": "persisted", "vacancy_id": 106129880, "total": 45, "answer_offset": 88, "snapshot": 3366114631489651888}
+{"at": "2026-12-15T17:34:20.732618+00:00", "event": "persisted", "vacancy_id": 106123092, "total": 46, "answer_offset": 90, "snapshot": 7125092620724917269}
+{"at": "2026-12-15T17:34:22.544754+00:00", "event": "persisted", "vacancy_id": 106117988, "total": 47, "answer_offset": 92, "snapshot": 5775492721264173526}
+{"at": "2026-12-15T17:34:28.356368+00:00", "event": "persisted", "vacancy_id": 106088180, "total": 48, "answer_offset": 94, "snapshot": 7242813875613099274}
+{"at": "2026-12-15T17:34:34.151805+00:00", "event": "persisted", "vacancy_id": 106086203, "total": 49, "answer_offset": 96, "snapshot": 306991166376775140}
+{"at": "2026-12-15T17:34:37.303968+00:00", "event": "persisted", "vacancy_id": 105877498, "total": 50, "answer_offset": 98, "snapshot": 1831290039834327998}
+{"at": "2026-12-15T17:34:43.003563+00:00", "event": "persisted", "vacancy_id": 105865176, "total": 51, "answer_offset": 100, "snapshot": 17210025162576532}
+{"at": "2026-12-15T17:34:44.394858+00:00", "event": "persisted", "vacancy_id": 105681557, "total": 52, "answer_offset": 102, "snapshot": 1167857900152162859}
+{"at": "2026-12-15T17:34:45.508998+00:00", "event": "persisted", "vacancy_id": 105678472, "total": 53, "answer_offset": 104, "snapshot": 3713277042298522956}
+{"at": "2026-12-15T17:34:46.760601+00:00", "event": "persisted", "vacancy_id": 105404396, "total": 54, "answer_offset": 106, "snapshot": 6931731836591407387}
+{"at": "2026-12-15T17:34:48.167903+00:00", "event": "persisted", "vacancy_id": 105133634, "total": 55, "answer_offset": 108, "snapshot": 4896035440934947441}
+{"at": "2026-12-15T17:34:49.182316+00:00", "event": "persisted", "vacancy_id": 104973471, "total": 56, "answer_offset": 110, "snapshot": 7212633493305809725}
+{"at": "2026-12-15T17:34:50.344568+00:00", "event": "persisted", "vacancy_id": 104636062, "total": 57, "answer_offset": 112, "snapshot": 1627532879576443055}
+{"at": "2026-12-15T17:34:51.558492+00:00", "event": "persisted", "vacancy_id": 104381719, "total": 58, "answer_offset": 114, "snapshot": 8375178934620269819}
+{"at": "2026-12-15T17:34:53.732329+00:00", "event": "persisted", "vacancy_id": 104209024, "total": 59, "answer_offset": 116, "snapshot": 6719059378983455798}
+{"at": "2026-12-15T17:34:55.430942+00:00", "event": "persisted", "vacancy_id": 103989947, "total": 60, "answer_offset": 118, "snapshot": 1900488333622588214}
+{"at": "2026-12-15T17:34:57.943339+00:00", "event": "persisted", "vacancy_id": 103988388, "total": 61, "answer_offset": 120, "snapshot": 1305019065902347368}
+{"at": "2026-12-15T17:35:00.436161+00:00", "event": "persisted", "vacancy_id": 103058156, "total": 62, "answer_offset": 122, "snapshot": 4846577812634151171}
+{"at": "2026-12-15T17:35:01.637014+00:00", "event": "persisted", "vacancy_id": 102653602, "total": 63, "answer_offset": 124, "snapshot": 2337336862447548764}
+{"at": "2026-12-15T17:35:08.355011+00:00", "event": "persisted", "vacancy_id": 100592070, "total": 64, "answer_offset": 126, "snapshot": 4044815492306721731}
+{"at": "2026-12-15T17:35:09.559011+00:00", "event": "persisted", "vacancy_id": 100585662, "total": 65, "answer_offset": 128, "snapshot": 7249166140250121788}
+{"at": "2026-12-15T17:35:11.139080+00:00", "event": "persisted", "vacancy_id": 96610425, "total": 66, "answer_offset": 130, "snapshot": 2050839516429997641}
+{"at": "2026-12-15T17:35:13.206171+00:00", "event": "persisted", "vacancy_id": 94684700, "total": 67, "answer_offset": 132, "snapshot": 3401168223198747276}
+{"at": "2026-12-15T17:35:16.127032+00:00", "event": "persisted", "vacancy_id": 93233715, "total": 68, "answer_offset": 134, "snapshot": 4625794734275072621}
+{"at": "2026-12-15T17:35:17.985087+00:00", "event": "persisted", "vacancy_id": 92202389, "total": 69, "answer_offset": 136, "snapshot": 3378034260296625477}
+{"at": "2026-12-15T17:35:19.895618+00:00", "event": "persisted", "vacancy_id": 107268519, "total": 70, "answer_offset": 138, "snapshot": 7387161520389964638}
+{"at": "2026-12-15T17:35:21.562352+00:00", "event": "persisted", "vacancy_id": 107267167, "total": 71, "answer_offset": 140, "snapshot": 5427169177689981217}
+{"at": "2026-12-15T17:35:24.397439+00:00", "event": "persisted", "vacancy_id": 107263691, "total": 72, "answer_offset": 142, "snapshot": 7858349385576748530}
+{"at": "2026-12-15T17:35:26.052445+00:00", "event": "persisted", "vacancy_id": 107259790, "total": 73, "answer_offset": 144, "snapshot": 4660990248696270604}
+{"at": "2026-12-15T17:35:27.288374+00:00", "event": "persisted", "vacancy_id": 107257345, "total": 74, "answer_offset": 146, "snapshot": 6209866377734863459}
+{"at": "2026-12-15T17:35:34.420962+00:00", "event": "persisted", "vacancy_id": 107257297, "total": 75, "answer_offset": 148, "snapshot": 208965874039729369}
+{"at": "2026-12-15T17:48:42.233057+00:00", "event": "sink_started", "already_written": 75}
+{"at": "2026-12-15T17:48:43.330284+00:00", "event": "persisted", "vacancy_id": 107256703, "total": 76, "answer_offset": 150, "snapshot": 6172026678985073939}
+{"at": "2026-12-15T17:48:44.477387+00:00", "event": "persisted", "vacancy_id": 107255173, "total": 77, "answer_offset": 152, "snapshot": 8470935517642907890}
+{"at": "2026-12-15T17:48:45.410498+00:00", "event": "persisted", "vacancy_id": 107252177, "total": 78, "answer_offset": 154, "snapshot": 6641751197644741562}
+{"at": "2026-12-15T17:48:46.461333+00:00", "event": "persisted", "vacancy_id": 107251431, "total": 79, "answer_offset": 156, "snapshot": 3206956783296740575}
+{"at": "2026-12-15T17:48:47.780882+00:00", "event": "persisted", "vacancy_id": 107248501, "total": 80, "answer_offset": 158, "snapshot": 734865645521365457}
+{"at": "2026-12-15T17:48:51.800233+00:00", "event": "persisted", "vacancy_id": 107246784, "total": 81, "answer_offset": 160, "snapshot": 594824235737062793}
+{"at": "2026-12-15T17:48:53.321690+00:00", "event": "persisted", "vacancy_id": 107230635, "total": 82, "answer_offset": 162, "snapshot": 4270635236934731046}
+{"at": "2026-12-15T17:48:55.899334+00:00", "event": "persisted", "vacancy_id": 107045223, "total": 83, "answer_offset": 164, "snapshot": 7817915603192792665}
+{"at": "2026-12-15T17:48:57.526157+00:00", "event": "persisted", "vacancy_id": 107027586, "total": 84, "answer_offset": 166, "snapshot": 7383905833749110907}
+{"at": "2026-12-15T17:48:58.683674+00:00", "event": "persisted", "vacancy_id": 106796635, "total": 85, "answer_offset": 168, "snapshot": 4369790461396537282}
+{"at": "2026-12-15T17:49:06.389156+00:00", "event": "persisted", "vacancy_id": 106594031, "total": 86, "answer_offset": 170, "snapshot": 7906342201331680996}
+{"at": "2026-12-15T17:49:07.444135+00:00", "event": "persisted", "vacancy_id": 106590542, "total": 87, "answer_offset": 172, "snapshot": 6564921428811271760}
+{"at": "2026-12-15T17:49:08.695603+00:00", "event": "persisted", "vacancy_id": 106523905, "total": 88, "answer_offset": 174, "snapshot": 5427281516687330178}
+{"at": "2026-12-15T17:49:09.774321+00:00", "event": "persisted", "vacancy_id": 106521044, "total": 89, "answer_offset": 176, "snapshot": 448900304768123879}
+{"at": "2026-12-15T17:49:10.801906+00:00", "event": "persisted", "vacancy_id": 106506919, "total": 90, "answer_offset": 178, "snapshot": 7650044987544712451}
+{"at": "2026-12-15T17:49:11.754437+00:00", "event": "persisted", "vacancy_id": 106350000, "total": 91, "answer_offset": 180, "snapshot": 2003570230883464806}
+{"at": "2026-12-15T17:49:13.697679+00:00", "event": "persisted", "vacancy_id": 106333356, "total": 92, "answer_offset": 182, "snapshot": 2664161085380303598}
+{"at": "2026-12-15T17:49:15.172158+00:00", "event": "persisted", "vacancy_id": 106050736, "total": 93, "answer_offset": 184, "snapshot": 3594415225586476129}
+{"at": "2026-12-15T17:49:16.244971+00:00", "event": "persisted", "vacancy_id": 106042765, "total": 94, "answer_offset": 186, "snapshot": 6215023655843569625}
+{"at": "2026-12-15T17:49:18.002318+00:00", "event": "persisted", "vacancy_id": 105637960, "total": 95, "answer_offset": 188, "snapshot": 706845929303087363}
+{"at": "2026-12-15T17:49:20.353064+00:00", "event": "persisted", "vacancy_id": 104970252, "total": 96, "answer_offset": 190, "snapshot": 4860649350071016108}
+{"at": "2026-12-15T17:49:23.535504+00:00", "event": "persisted", "vacancy_id": 104870373, "total": 97, "answer_offset": 192, "snapshot": 5972383474248515858}
+{"at": "2026-12-15T17:49:31.748393+00:00", "event": "persisted", "vacancy_id": 102345845, "total": 98, "answer_offset": 194, "snapshot": 5857839745561764196}
+{"at": "2026-12-15T17:49:32.681970+00:00", "event": "persisted", "vacancy_id": 102211426, "total": 99, "answer_offset": 196, "snapshot": 4298009517801178227}
+{"at": "2026-12-15T17:49:34.171421+00:00", "event": "persisted", "vacancy_id": 101951553, "total": 100, "answer_offset": 198, "snapshot": 3259834140847653863}
+{"at": "2026-12-15T17:49:35.295636+00:00", "event": "persisted", "vacancy_id": 101741848, "total": 101, "answer_offset": 200, "snapshot": 6384078371928867900}
+{"at": "2026-12-15T17:49:38.545919+00:00", "event": "persisted", "vacancy_id": 101514782, "total": 102, "answer_offset": 202, "snapshot": 6561747147724865706}
+{"at": "2026-12-15T17:49:40.399420+00:00", "event": "persisted", "vacancy_id": 93315529, "total": 103, "answer_offset": 204, "snapshot": 141774150231116860}
+{"at": "2026-12-15T17:49:42.596641+00:00", "event": "persisted", "vacancy_id": 86299667, "total": 104, "answer_offset": 206, "snapshot": 5212112102332052944}
+{"at": "2026-12-15T17:49:45.056122+00:00", "event": "persisted", "vacancy_id": 83395419, "total": 105, "answer_offset": 208, "snapshot": 5903954490379638454}
+{"at": "2026-12-15T17:49:46.302079+00:00", "event": "persisted", "vacancy_id": 107215872, "total": 106, "answer_offset": 210, "snapshot": 3509145299288744912}
+{"at": "2026-12-15T17:49:48.781442+00:00", "event": "persisted", "vacancy_id": 107215774, "total": 107, "answer_offset": 212, "snapshot": 2421913849936164644}
+{"at": "2026-12-15T17:49:51.055032+00:00", "event": "persisted", "vacancy_id": 107215171, "total": 108, "answer_offset": 214, "snapshot": 3643862978157442833}
+{"at": "2026-12-15T17:49:56.747330+00:00", "event": "persisted", "vacancy_id": 107214245, "total": 109, "answer_offset": 216, "snapshot": 5148658890238319933}
+{"at": "2026-12-15T17:49:57.640893+00:00", "event": "persisted", "vacancy_id": 107211753, "total": 110, "answer_offset": 218, "snapshot": 6145500173783577318}
+{"at": "2026-12-15T17:49:58.751018+00:00", "event": "persisted", "vacancy_id": 107211465, "total": 111, "answer_offset": 220, "snapshot": 5864617302495623342}
+{"at": "2026-12-15T17:50:00.392515+00:00", "event": "persisted", "vacancy_id": 107202758, "total": 112, "answer_offset": 222, "snapshot": 1628513925081252346}
+{"at": "2026-12-15T17:50:03.976976+00:00", "event": "persisted", "vacancy_id": 107199831, "total": 113, "answer_offset": 224, "snapshot": 3323085221749115392}
+{"at": "2026-12-15T17:50:11.642759+00:00", "event": "persisted", "vacancy_id": 107198611, "total": 114, "answer_offset": 226, "snapshot": 5718817552449909894}
+{"at": "2026-12-15T17:50:13.252831+00:00", "event": "persisted", "vacancy_id": 107196523, "total": 115, "answer_offset": 228, "snapshot": 7154940008917340125}
+{"at": "2026-12-15T17:50:15.548649+00:00", "event": "persisted", "vacancy_id": 107196286, "total": 116, "answer_offset": 230, "snapshot": 3074207816974804179}
+{"at": "2026-12-15T17:50:22.571426+00:00", "event": "persisted", "vacancy_id": 107192182, "total": 117, "answer_offset": 232, "snapshot": 8441636681559460038}
+{"at": "2026-12-15T17:50:23.595980+00:00", "event": "persisted", "vacancy_id": 107191348, "total": 118, "answer_offset": 234, "snapshot": 4273034496694715084}
+{"at": "2026-12-15T17:50:24.778802+00:00", "event": "persisted", "vacancy_id": 107188817, "total": 119, "answer_offset": 236, "snapshot": 5615953413944234766}
+{"at": "2026-12-15T17:50:25.857709+00:00", "event": "persisted", "vacancy_id": 107187983, "total": 120, "answer_offset": 238, "snapshot": 6688814480689828938}
+{"at": "2026-12-15T17:50:28.676297+00:00", "event": "persisted", "vacancy_id": 107187353, "total": 121, "answer_offset": 240, "snapshot": 4978532759317910429}
+{"at": "2026-12-15T17:50:32.688333+00:00", "event": "persisted", "vacancy_id": 107185689, "total": 122, "answer_offset": 242, "snapshot": 3453769630213626953}
+{"at": "2026-12-15T17:50:37.615429+00:00", "event": "persisted", "vacancy_id": 107185025, "total": 123, "answer_offset": 244, "snapshot": 2653184815387632296}
+{"at": "2026-12-15T17:50:41.111901+00:00", "event": "persisted", "vacancy_id": 107179819, "total": 124, "answer_offset": 246, "snapshot": 8142602005415886737}
+{"at": "2026-12-15T17:50:48.213391+00:00", "event": "persisted", "vacancy_id": 107178911, "total": 125, "answer_offset": 248, "snapshot": 1583306269682556805}
+{"at": "2026-12-15T17:50:49.294270+00:00", "event": "persisted", "vacancy_id": 107178471, "total": 126, "answer_offset": 250, "snapshot": 9221685414632533110}
+{"at": "2026-12-15T17:50:50.372823+00:00", "event": "persisted", "vacancy_id": 107174797, "total": 127, "answer_offset": 252, "snapshot": 1793035834211334322}
+{"at": "2026-12-15T17:50:51.500435+00:00", "event": "persisted", "vacancy_id": 107163382, "total": 128, "answer_offset": 254, "snapshot": 6888219065423196401}
+{"at": "2026-12-15T17:50:54.362092+00:00", "event": "persisted", "vacancy_id": 107159497, "total": 129, "answer_offset": 256, "snapshot": 4044423683427720823}
+{"at": "2026-12-15T17:50:57.365277+00:00", "event": "persisted", "vacancy_id": 107159429, "total": 130, "answer_offset": 258, "snapshot": 6754967920978611952}
+{"at": "2026-12-15T17:51:01.123528+00:00", "event": "persisted", "vacancy_id": 107137311, "total": 131, "answer_offset": 260, "snapshot": 7094313932627959966}
+{"at": "2026-12-15T17:51:02.640228+00:00", "event": "persisted", "vacancy_id": 107017983, "total": 132, "answer_offset": 262, "snapshot": 8856620118423327439}
+{"at": "2026-12-15T17:51:04.721295+00:00", "event": "persisted", "vacancy_id": 107005863, "total": 133, "answer_offset": 264, "snapshot": 1610844517010850177}
+{"at": "2026-12-15T17:51:06.748651+00:00", "event": "persisted", "vacancy_id": 107005569, "total": 134, "answer_offset": 266, "snapshot": 4577433236300012817}
+{"at": "2026-12-15T17:51:13.947681+00:00", "event": "persisted", "vacancy_id": 106996312, "total": 135, "answer_offset": 268, "snapshot": 8377800545304441617}
+{"at": "2026-12-15T17:51:15.150199+00:00", "event": "persisted", "vacancy_id": 106995113, "total": 136, "answer_offset": 270, "snapshot": 3558126691305944876}
+{"at": "2026-12-15T17:51:16.158477+00:00", "event": "persisted", "vacancy_id": 106921350, "total": 137, "answer_offset": 272, "snapshot": 9037853523243470539}
+{"at": "2026-12-15T17:51:17.364970+00:00", "event": "persisted", "vacancy_id": 106920713, "total": 138, "answer_offset": 274, "snapshot": 4070659087118907935}
+{"at": "2026-12-15T17:51:20.262988+00:00", "event": "persisted", "vacancy_id": 106906004, "total": 139, "answer_offset": 276, "snapshot": 5770207176723255200}
+{"at": "2026-12-15T17:51:22.651881+00:00", "event": "persisted", "vacancy_id": 106902842, "total": 140, "answer_offset": 278, "snapshot": 695204007189928237}
+{"at": "2026-12-15T17:51:23.957558+00:00", "event": "persisted", "vacancy_id": 106877454, "total": 141, "answer_offset": 280, "snapshot": 7959435073963521564}
+{"at": "2026-12-15T17:51:25.483199+00:00", "event": "persisted", "vacancy_id": 106737369, "total": 142, "answer_offset": 282, "snapshot": 7524714529185682766}
+{"at": "2026-12-15T17:51:30.271552+00:00", "event": "persisted", "vacancy_id": 106706955, "total": 143, "answer_offset": 284, "snapshot": 5549485932354778396}
+{"at": "2026-12-15T17:51:32.249461+00:00", "event": "persisted", "vacancy_id": 106698399, "total": 144, "answer_offset": 286, "snapshot": 2005683123493660817}
+{"at": "2026-12-15T17:51:39.291941+00:00", "event": "persisted", "vacancy_id": 106587281, "total": 145, "answer_offset": 288, "snapshot": 5966253745351990762}
+{"at": "2026-12-15T17:51:40.375585+00:00", "event": "persisted", "vacancy_id": 106466112, "total": 146, "answer_offset": 290, "snapshot": 3823383045130793726}
+{"at": "2026-12-15T17:51:41.654817+00:00", "event": "persisted", "vacancy_id": 106463824, "total": 147, "answer_offset": 292, "snapshot": 3476190193661025980}
+{"at": "2026-12-15T17:51:42.844611+00:00", "event": "persisted", "vacancy_id": 106440486, "total": 148, "answer_offset": 294, "snapshot": 5895563721601298542}
+{"at": "2026-12-15T17:51:43.973245+00:00", "event": "persisted", "vacancy_id": 106438196, "total": 149, "answer_offset": 296, "snapshot": 3611876774533299440}
+{"at": "2026-12-15T17:51:45.615110+00:00", "event": "persisted", "vacancy_id": 106430110, "total": 150, "answer_offset": 298, "snapshot": 4283613449697332197}

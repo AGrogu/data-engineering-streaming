@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-15T17:35:32.463309+00:00",
+  "epoch": 1797356132.4633322,
+  "answered": 75,
+  "persisted": 74,
+  "before": "\nGROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID\nhw7-decision-v1 vacancies       0          75              150             75              rdkafka-f7b5ba8d-bad1-4904-a8dc-1baf7cd71aa9 /172.24.0.1     rdkafka\n",
+  "restarted_at": "2026-12-15T17:48:39.916155+00:00",
+  "restart_epoch": 1797356919.916109,
+  "pause_seconds": 787.4527769088745,
+  "last_committed_before_stop": 75,
+  "first_committed_after_restart": 75,
+  "continued_from_committed_position": true,
+  "completed_before_stop": 75,
+  "completed_after_restart": 75
+}
